@@ -1,0 +1,67 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Qānūn to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "jabeh",
+        "name": "Soundbox (Ja'beh-ye Ṣowtī)",
+        "persian": "جعبه صوتی",
+        "material": "Aged Walnut Wood",
+        "description": "Right-angled trapezoidal resonance box formed by top and bottom plates joined by four side rails, pierced with decorative wooden soundholes (shabakeh)."
+      },
+      {
+        "id": "pust",
+        "name": "Skin Section (Pūst)",
+        "persian": "پوست",
+        "material": "Camel, Calf, or Fish Skin (~15 × 40 cm)",
+        "description": "Covers a rectangular window on the right side of the soundboard (as one piece or four square/diamond panels); chosen thicker than other instruments to bear the tension of 81 strings."
+      },
+      {
+        "id": "pardehgardan",
+        "name": "Tuning Levers (Pardeh-Gardān)",
+        "persian": "پرده‌گردان",
+        "material": "27 Metal Lever Sets",
+        "description": "Mounted on the left side after the nut; operated by the left hand (either 4–5 flip levers or continuous rail sliders per course) to shift pitch from bemol to diyez-sorī."
+      },
+      {
+        "id": "kharak",
+        "name": "Bridge (Kharak)",
+        "persian": "خرک",
+        "material": "Wood + Bone Strip (~35 × 2 cm)",
+        "description": "Long single-piece bridge resting on four small wooden feet atop the skin section; topped with a grooved bone strip (81 notches) so strings do not cut into the wood."
+      },
+      {
+        "id": "pol",
+        "name": "Internal Braces (Pol)",
+        "persian": "پل‌ها",
+        "material": "3 Internal Wooden Braces",
+        "description": "One brace separates the skin and wooden sections while two support the wooden plate, resisting string pressure and balancing tonal response."
+      },
+      {
+        "id": "gushi",
+        "name": "Pegs & Tuning Key (Gūshī)",
+        "persian": "گوشی‌ها و کلید کوک",
+        "material": "81 Wooden Pegs + 10 cm Metal Key",
+        "description": "Pyramid-headed wooden pegs set vertically along the left side behind the wooden nut (sheyṭānak), tuned with a handheld metal key."
+      },
+      {
+        "id": "simgir",
+        "name": "Tailpiece Box (Sīm-gīr)",
+        "persian": "سیم‌گیر / جعبه گره‌ها",
+        "material": "Hollow Right-Side Rail",
+        "description": "Hollow channel (sometimes with a removable lid) along the right rail where string knots are anchored before passing through small holes onto the bridge."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click each register of the 27-course Qānūn to hear its 3.5-octave span across bass and treble clefs.",
+    "playAllLabel": "Hear 3.5-Octave Span",
+    "defaultReadout": "Standard Iranian Qānūn spans ~3.5 octaves (27 triple-strung courses), notated on a grand staff (bass + treble clefs).",
+    "items": [
+      { "sublabel": "Bass Clef (Low)", "label": "G2 – F3", "gauge": "Metal-Wound · 1–2 Strings/Course", "hz": 98.00, "info": "Lowest octave (notated in bass clef): rich metal-wound bass courses; here sounding G2." },
+      { "sublabel": "Lower-Mid", "label": "G3 – F4", "gauge": "Triple Unison · Nylon/Gut", "hz": 196.00, "info": "Lower-middle register (treble clef): warm, resonant triple-strung courses; here sounding G3." },
+      { "sublabel": "Upper-Mid", "label": "G4 – F5", "gauge": "Triple Unison · Nylon/Gut", "hz": 392.00, "info": "Upper-middle melodic register: crisp projection over the skin bridge; here sounding G4." },
+      { "sublabel": "Treble (High)", "label": "G5 – C6", "gauge": "Triple Unison · High Tension", "hz": 783.99, "info": "Highest register of the 3.5-octave compass: bright, shimmering timbre; here sounding G5." }
+    ]
+  }
+}

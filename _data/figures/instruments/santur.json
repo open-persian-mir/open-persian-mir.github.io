@@ -1,0 +1,60 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Santūr to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "jabeh",
+        "name": "Soundbox (Ja'beh-ye Ṣowtī)",
+        "persian": "جعبه صوتی",
+        "material": "Walnut, Āzād, or Betel Wood",
+        "description": "Isosceles trapezoidal box (~90 cm long side, ~36 cm short side, 26 cm width, 6 cm side height) with two pierced soundholes (gol-e moshabbak) on the top soundboard."
+      },
+      {
+        "id": "pol",
+        "name": "Soundposts (Pol-hā)",
+        "persian": "پل‌ها",
+        "material": "Cylindrical Wooden Posts",
+        "description": "Pencil-diameter wooden posts glued between the top and bottom plates to support string pressure, prevent warping, and balance tonal resonance (larger models may use comb braces)."
+      },
+      {
+        "id": "kharak",
+        "name": "Bridges (Kharak)",
+        "persian": "خرک",
+        "material": "18 Wooden Bridges + Steel Wire",
+        "description": "Two rows of 9 cylindrical bridges (~2 cm tall, 1.5 cm dia.) topped with a 2 mm steel wire (maftūl) for crisp tone. Right bridges are 2 mm shorter so left strings pass cleanly over them."
+      },
+      {
+        "id": "gushi",
+        "name": "Tuning Pins & Key (Gūshī)",
+        "persian": "گوشی‌ها و کلید کوک",
+        "material": "72 Steel Pins (18 Groups of 4)",
+        "description": "Mounted along the right-hand rail in groups of four; tuned using a T-shaped metal tuning key (kelīd-e kūk)."
+      },
+      {
+        "id": "sheytanak",
+        "name": "Nuts (Sheyṭānak)",
+        "persian": "شیطانک",
+        "material": "2 Wooden Strips + Metal Wire",
+        "description": "Two narrow wooden strips glued along the left and right edges of the soundboard, grooved at 1 mm intervals with a 1–1.5 mm metal wire running along the top."
+      },
+      {
+        "id": "simgir",
+        "name": "Hitch Pins (Sīm-gīr)",
+        "persian": "سیم‌گیر",
+        "material": "72 Metal Pins (2.5 cm × 1.5 mm)",
+        "description": "Set in groups of four along the left-hand rail, anchoring the knotted end of each of the 72 strings."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click each register position of the 9-bridge Sol-kūk Santūr to hear how the right bridges (yellow strings) and left bridges (white strings) span over three octaves.",
+    "playAllLabel": "Hear All 4 Positions",
+    "defaultReadout": "Standard 9-bridge Sol-kūk Santūr spans 27 pitches across Positions 1–3 (E3 to F6), with an optional 4th Position behind the right bridges.",
+    "items": [
+      { "sublabel": "Position 1 (Right)", "label": "E3 – F4", "gauge": "36 Yellow Brass Strings (0.40 mm)", "hz": 196.00, "info": "1st Position (Right Bridges, yellow strings): Warm lower register; here sounding G3." },
+      { "sublabel": "Position 2 (Left Front)", "label": "E4 – F5", "gauge": "36 White Steel Strings (0.40 mm)", "hz": 392.00, "info": "2nd Position (Front of Left Bridges, white strings): Bright middle register an octave above Position 1; here sounding G4." },
+      { "sublabel": "Position 3 (Left Back)", "label": "E5 – F6", "gauge": "1/3 Bridge Ratio (Octave)", "hz": 783.99, "info": "3rd Position (Back of Left Bridges): Sounds one octave above Position 2 due to the 1/3 bridge placement; here sounding G5." },
+      { "sublabel": "Position 4 (Right Back)", "label": "Upper Octave", "gauge": "1/9 Bridge Ratio", "hz": 1046.50, "info": "4th Position (Back of Right Bridges): Extended upper octave achieved when right bridges sit at 1/9 of the string length; here sounding C6." }
+    ]
+  }
+}

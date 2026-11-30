@@ -1,0 +1,53 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Ney to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "badaneh",
+        "name": "Reed Tube (Haft-Band)",
+        "persian": "بدنه نی (هفت‌بند)",
+        "material": "Natural Reed (30–65 cm × 1.5–3 cm)",
+        "description": "Hollow natural reed spanning 6 nodes (gereh) and 7 segments (band). Dry-climate reeds are prized for dense, crack-resistant walls; shorter, narrower tubes yield higher pitches."
+      },
+      {
+        "id": "dahaneh",
+        "name": "Mouthpiece & Brass Sleeves",
+        "persian": "دهانه و لوله برنجی",
+        "material": "Brass (~7 cm Sleeves)",
+        "description": "Short cylindrical brass sleeves matching the reed's diameter reinforce both the mouthpiece (placed between the front teeth or lips) and the bottom opening."
+      },
+      {
+        "id": "gereh",
+        "name": "Wrapped Nodes (Gereh-hā)",
+        "persian": "گره‌ها",
+        "material": "6 Nodes with Protective Bands",
+        "description": "The six natural growth joints along the reed are wrapped with protective strips (navār) during construction to reinforce the bore against splitting."
+      },
+      {
+        "id": "surakh-jolo",
+        "name": "Front Fingerholes",
+        "persian": "پنج سوراخ جلو",
+        "material": "5 Front Tone Holes",
+        "description": "Numbered 1 to 5 from bottom to top; opened, closed, or half-covered by the fingers of both hands to articulate whole tones, semitones, and microtones."
+      },
+      {
+        "id": "surakh-posht",
+        "name": "Back Thumbhole",
+        "persian": "سوراخ شست (پشت)",
+        "material": "1 Rear Tone Hole (Hole 6)",
+        "description": "Single rear aperture controlled by the thumb of the upper hand, critical for register transitions and upper-octave intonation."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click each of the four acoustic registers of a concert-pitch (C) Ney to hear its characteristic pitch center across the 2.5-octave compass.",
+    "playAllLabel": "Hear All 4 Registers",
+    "defaultReadout": "A standard Ney spans ~2.5 octaves across four breath-controlled registers: Bam, Owj, Gheyṣ, and Zeyl (Pas-Gheyṣ).",
+    "items": [
+      { "sublabel": "Register 1", "label": "Bam & Bam-e Narm", "gauge": "Low · Full Volume", "hz": 261.63, "wave": "sine", "info": "Bam & Bam-e Narm (بم و بم نرم): Warm, breathy lowest register with the fullest acoustic volume; here sounding C4." },
+      { "sublabel": "Register 2", "label": "Owj", "gauge": "Middle · Core Range", "hz": 392.00, "wave": "sine", "info": "Owj (اوج): Resonant middle register forming the expressive core of Ney performance; here sounding G4." },
+      { "sublabel": "Register 3", "label": "Gheyṣ", "gauge": "Upper-Mid · Bright", "hz": 523.25, "wave": "sine", "info": "Gheyṣ (غیث): Bright, focused upper-middle register produced with increased breath speed; here sounding C5." },
+      { "sublabel": "Register 4", "label": "Zeyl (Pas-Gheyṣ)", "gauge": "High · Piercing", "hz": 783.99, "wave": "sine", "info": "Zeyl / Pas-Gheyṣ (ذیل / پس‌غیث): Highest register with narrower volume and intense overtone clarity; here sounding G5." }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Robāb to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "kaseh",
+        "name": "Soundbox (Kāseh)",
+        "persian": "کاسه طنینی",
+        "material": "One-Piece Walnut or Mulberry",
+        "description": "Large hollow lower bowl carved integrally with the body; two upper side indentations give it a two-parted waisted profile, with thick skin stretched over the opening."
+      },
+      {
+        "id": "sineh",
+        "name": "Chest (Sīneh)",
+        "persian": "سینه",
+        "material": "Hollow Wood Box + Thin Top Plate",
+        "description": "Roughly triangular hollow chamber matching the bowl's length, covered by a thin wooden plate. On urban robābs without sympathetic strings, the side peg holes stay open to aid sound projection."
+      },
+      {
+        "id": "pust",
+        "name": "Skin Membrane (Pūst)",
+        "persian": "پوست",
+        "material": "Thick Sheep or Cow Hide",
+        "description": "Chosen noticeably thicker than on other skin-bellied lutes to withstand the heavy downward pressure of thick bass strings and a short neck."
+      },
+      {
+        "id": "kharak",
+        "name": "Bridge (Kharak)",
+        "persian": "خرک",
+        "material": "Wood or Horn (~6 cm)",
+        "description": "Rests on two small feet atop the kāseh skin with shallow string grooves. Best tone is achieved by plucking slightly toward the sīneh rather than right next to the bridge."
+      },
+      {
+        "id": "dasteh",
+        "name": "Short Fretted Neck (Dasteh)",
+        "persian": "دسته و دستان‌ها",
+        "material": "Wood + 4 Tied Gut/Nylon Frets",
+        "description": "Short, tapered continuation of the sīneh—often inlaid with bone—carrying typically 4 movable gut or nylon frets (dastān)."
+      },
+      {
+        "id": "sarpanjeh",
+        "name": "Pegbox & Pegs (Sarpanjeh)",
+        "persian": "سرپنجه و گوشی‌ها",
+        "material": "Wood (6 Pegs, 3 per Side)",
+        "description": "Small hollow pegbox angled slightly backward above a thin bone nut (sheyṭānak), housing 6 wide-headed wooden pegs (7 if a vākhān string is added) and sometimes topped with an ornamental finial (ṣorāḥī)."
+      },
+      {
+        "id": "simgir",
+        "name": "Tailpiece (Sīm-gīr)",
+        "persian": "سیم‌گیر",
+        "material": "Brass / Metal",
+        "description": "Small metal anchor mounted at the base of the kāseh securing the knotted ends of the strings."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click any open course to hear sounding Robāb pitches (one octave below treble-clef notation) across its 1.5-octave bass register.",
+    "playAllLabel": "Strum All 3 Open Courses",
+    "defaultReadout": "Standard urban Robāb carries 6 strings in 3 unison pairs (sounding 1 octave lower than written treble clef), with the 5th/6th bass course retuned by dastgāh.",
+    "items": [
+      { "sublabel": "Strings 1–2", "label": "C3 (Written C4)", "gauge": "Unison Pair · Uncoated Nylon", "hz": 130.81, "info": "1st & 2nd strings (uncoated nylon): primary melodic bass course, sounding an octave below written pitch." },
+      { "sublabel": "Strings 3–4", "label": "G2 (Written G3)", "gauge": "Unison Pair · Metal-Wound", "hz": 98.00, "info": "3rd & 4th strings (metal-wound): warm middle bass course." },
+      { "sublabel": "Strings 5–6", "label": "D2 (Written D3)", "gauge": "Thick Metal-Wound · Variable", "hz": 73.42, "info": "5th & 6th strings (thick metal-wound): lowest bass course, retuned according to the dastgāh or āvāz." }
+    ]
+  }
+}

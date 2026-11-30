@@ -1,0 +1,67 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Tār to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "kaseh",
+        "name": "Soundbox (Kāseh & Naqqāreh)",
+        "persian": "کاسه طنینی و نقاره",
+        "material": "Carved Mulberry Wood",
+        "description": "Carved from a single block of mulberry wood into two hollow pear-shaped cavities—the larger kāseh and smaller naqqāreh—with open fronts covered by stretched skin."
+      },
+      {
+        "id": "pust",
+        "name": "Skin Membrane (Pūst)",
+        "persian": "پوست",
+        "material": "Thin Goat or Lamb Skin",
+        "description": "Stretched tightly across both the kāseh and naqqāreh openings; transmits string vibrations from the bridge into the wooden resonance chamber."
+      },
+      {
+        "id": "kharak",
+        "name": "Bridge (Kharak)",
+        "persian": "خرک",
+        "material": "Bone (~5 × 2 cm)",
+        "description": "Rests on the kāseh skin on two small feet with shallow top grooves separating the six strings; stabilized via short gut loops anchored to the tailpiece."
+      },
+      {
+        "id": "dasteh",
+        "name": "Neck (Dasteh)",
+        "persian": "دسته",
+        "material": "Walnut or Mulberry (~50 × 4 cm)",
+        "description": "Solid half-round wooden neck—flat on the fingerboard side, semicircular on the back—inlaid with two bone strips along the edges to prevent finger wear."
+      },
+      {
+        "id": "dastan",
+        "name": "Frets (Dastān-hā)",
+        "persian": "دستان‌ها",
+        "material": "28 Tied Gut or Nylon Frets",
+        "description": "Wrapped 3–4 times around the neck with knots seated in a top groove. Movable so performers can micro-adjust intonation for different dastgāhs."
+      },
+      {
+        "id": "sarpanjeh",
+        "name": "Pegbox & Pegs (Sarpanjeh & Gūshī)",
+        "persian": "سرپنجه و گوشی‌ها",
+        "material": "Mulberry Wood (6 Pegs)",
+        "description": "Hollow tuning box at the top of the neck housing six wide-headed wooden pegs (three per side), separated from the neck by a 2 mm bone nut (sheyṭānak)."
+      },
+      {
+        "id": "simgir",
+        "name": "Tailpiece (Sīm-gīr)",
+        "persian": "سیم‌گیر",
+        "material": "Wood or Bone",
+        "description": "Small grooved anchor mounted at the base of the kāseh where the looped ends of all six strings attach."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click any open string course to hear standard Tār tuning (C4 / G3 / C4 / C3) and inspect its material and gauge.",
+    "playAllLabel": "Strum All 6 Open Strings",
+    "defaultReadout": "Standard Tār open-string tuning: 1st/2nd unison (C4), 3rd/4th unison a 4th lower (G3), 5th vākhān drone (C4), and 6th bass (C3).",
+    "items": [
+      { "sublabel": "Strings 1–2", "label": "C4 (Do)", "gauge": "White Steel · 0.18–0.20 mm", "hz": 261.63, "info": "1st & 2nd strings (white steel): tuned in unison as the primary melodic course." },
+      { "sublabel": "Strings 3–4", "label": "G3 (Sol)", "gauge": "Yellow Brass · 0.18–0.22 mm", "hz": 196.00, "info": "3rd & 4th strings (yellow brass): tuned in unison a perfect fourth below the 1st/2nd course." },
+      { "sublabel": "String 5 (Vākhān)", "label": "C4 (Do)", "gauge": "Thin White Steel", "hz": 261.63, "info": "5th string (vākhān / drone): added by Darvīsh Khān; tuned in unison with the 1st/2nd course (variable by dastgāh)." },
+      { "sublabel": "String 6 (Bam)", "label": "C3 (Do)", "gauge": "Yellow Metal · 0.38 mm", "hz": 130.81, "info": "6th string (bass / bam): tuned an octave below the 1st/2nd course; can be plucked with the right-hand thumb or stopped with the left thumb (+)." }
+    ]
+  }
+}

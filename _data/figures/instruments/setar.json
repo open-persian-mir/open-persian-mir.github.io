@@ -1,0 +1,67 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Setār to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "kaseh",
+        "name": "Soundbox (Kāseh)",
+        "persian": "کاسه طنینی",
+        "material": "Carved or Ribbed Wood",
+        "description": "Pear-shaped wooden resonator either carved from a single block or assembled from joined wooden ribs (tark-hā), occasionally inlaid with mother-of-pearl or bone."
+      },
+      {
+        "id": "safheh",
+        "name": "Soundboard (Ṣafḥeh-ye Rū)",
+        "persian": "صفحه رو",
+        "material": "Thin Wooden Top Plate",
+        "description": "Covers the open face of the soundbox and features small perforated soundholes allowing acoustic resonance to project."
+      },
+      {
+        "id": "kharak",
+        "name": "Bridge (Kharak)",
+        "persian": "خرک",
+        "material": "Wood (~4 cm × 7 mm)",
+        "description": "Low, flat-bottomed wooden bridge resting directly on the soundboard with shallow top grooves keeping the four strings evenly spaced."
+      },
+      {
+        "id": "dasteh",
+        "name": "Neck (Dasteh)",
+        "persian": "دسته",
+        "material": "Solid Wood (45–50 × 2.5 cm)",
+        "description": "Slender solid wooden neck—flat on the fingerboard side, semicircular on the back—sometimes adorned with bone inlay."
+      },
+      {
+        "id": "dastan",
+        "name": "Frets (Dastān-hā)",
+        "persian": "دستان‌ها",
+        "material": "28 Tied Gut or Nylon Frets",
+        "description": "Identical fretting layout to the tār: 28 movable frets tied in groups of 3 and 4, allowing microtonal adjustment across all 12 modes."
+      },
+      {
+        "id": "sarpanjeh",
+        "name": "Pegbox & Pegs (Sarpanjeh & Gūshī)",
+        "persian": "سرپنجه و گوشی‌ها",
+        "material": "Wood (4 Pegs, 2 per Side)",
+        "description": "Either hollowed like a tār pegbox or solid with external string winding (secured by a gut loop tied just above the 4 mm wooden nut / sheyṭānak)."
+      },
+      {
+        "id": "simgir",
+        "name": "Tailpiece (Sīm-gīr)",
+        "persian": "سیم‌گیر",
+        "material": "Wood or Bone",
+        "description": "Small grooved anchor mounted at the bottom edge of the soundbox where the knotted ends of the four strings attach."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click any open string to hear standard Setār tuning (C4 / G3 / C4 / C3) and inspect its gauge and historical role.",
+    "playAllLabel": "Strum All 4 Open Strings",
+    "defaultReadout": "Standard Setār open-string tuning: 1st melodic (C4), 2nd (G3), 3rd vākhān drone (C4), and 4th Moshtāq bass (C3).",
+    "items": [
+      { "sublabel": "String 1", "label": "C4 (Do)", "gauge": "White Steel · 0.20 mm", "hz": 261.63, "info": "1st string: primary melodic string (white steel, 0.20 mm)." },
+      { "sublabel": "String 2", "label": "G3 (Sol)", "gauge": "Yellow Brass · 0.20 mm", "hz": 196.00, "info": "2nd string: tuned a perfect fourth below the 1st string (0.20 mm)." },
+      { "sublabel": "String 3 (Vākhān)", "label": "C4 (Do)", "gauge": "Yellow Brass · 0.22 mm", "hz": 261.63, "info": "3rd string (vākhān / drone): yellow metal (0.22 mm), tuned in unison with the 1st string and retuned by mode." },
+      { "sublabel": "String 4 (Moshtāq)", "label": "C3 (Do)", "gauge": "Bass Metal · 0.36–0.38 mm", "hz": 130.81, "info": "4th string (bam / Moshtāq): added by Moshtāq Alī Shāh; tuned an octave below the 1st string and retuned by mode." }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Daf to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "kamaneh",
+        "name": "Frame (Kamāneh)",
+        "persian": "کمانه",
+        "material": "Single-Ply (Yek-kameh) or Two-Ply (Do-kameh) Wood",
+        "description": "Circular wooden hoop (~60 cm dia., ~6 cm wide; 2–3 mm thick at the skin lip, ~1.5 cm at the open edge). Yek-kameh (single 1.5 cm strip) is lighter; Do-kameh (two pressed 0.5 cm strips) is heavier but resists warping under skin tension."
+      },
+      {
+        "id": "shasti",
+        "name": "Thumb Notch (Shastī)",
+        "persian": "شستی",
+        "material": "Carved Frame Indentation",
+        "description": "Small ergonomic notch carved on the open side of the wooden frame where the left thumb rests to stabilize the drum during performance."
+      },
+      {
+        "id": "pust",
+        "name": "Drumhead (Pūst)",
+        "persian": "پوست",
+        "material": "Aged Sheep, Goat, Deer, or Synthetic Skin",
+        "description": "Natural skin of uniform thickness gives the traditional warm tone. Modern plastic/synthetic heads resist heat and humidity and deliver a brighter, louder, non-traditional sound."
+      },
+      {
+        "id": "halqeh",
+        "name": "Internal Rings (Ḥalqeh-hā)",
+        "persian": "حلقه‌ها",
+        "material": "Metal Rings in Clusters of 4",
+        "description": "Hung in groups of four on small hooks spaced 1 cm apart along the inner wall (3 cm from the skin). Tilting or snapping the daf sends the rings against the skin or jingles them independently."
+      },
+      {
+        "id": "golmikh",
+        "name": "Tacks / Adhesive (Gol-mīkh)",
+        "persian": "گل‌میخ",
+        "material": "Flat-Headed Tacks or Glue",
+        "description": "Flat-headed tacks (similar to thumbtacks) fasten the stretched skin around the outer rim of the frame; some dafs instead secure the skin with glue (chasb or serīsh)."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click each zone of the Daf to hear its relative register and see how it maps onto the modern 4-line percussion staff.",
+    "playAllLabel": "Hear All 4 Staff Lines",
+    "defaultReadout": "Modern Daf notation uses a 4-line staff: Center Bass (Line 1), Middle Zone (Line 2), High Rim (Line 3), and Internal Rings (Line 4).",
+    "items": [
+      { "sublabel": "Staff Line 1", "label": "Center (Bass)", "gauge": "Nāḥīyeh-ye Markazī", "hz": 92.50, "wave": "sine", "info": "Line 1 (Center of skin): Deep, resonant bass stroke." },
+      { "sublabel": "Staff Line 2", "label": "Middle Zone", "gauge": "Nāḥīyeh-ye Mīyānī", "hz": 165.00, "wave": "triangle", "info": "Line 2 (Middle zone): Balanced mid-range articulation." },
+      { "sublabel": "Staff Line 3", "label": "Rim / Edge", "gauge": "Nāḥīyeh-ye Kenāreh", "hz": 295.00, "wave": "triangle", "info": "Line 3 (Rim of skin): Crisp, high-pitched finger strokes." },
+      { "sublabel": "Staff Line 4", "label": "Metal Rings", "gauge": "Ḥalqeh-hā (Jingle)", "hz": 880.00, "wave": "sawtooth", "info": "Line 4 (Metal rings): Shimmering metallic ring rattle or snap against the drumhead." }
+    ]
+  }
+}

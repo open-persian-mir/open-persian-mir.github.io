@@ -1,0 +1,53 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Tombak to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "dahaneh-bozorg",
+        "name": "Large Opening (Dahāneh-ye Bozorg)",
+        "persian": "دهانه بزرگ",
+        "material": "Beveled Rim (2.5 cm → 2 mm)",
+        "description": "Must be turned into a perfect circle so rim tones remain uniform all around. Its 2.5 cm wall is beveled (pakh) down to 2 mm at the lip where the skin stretches over."
+      },
+      {
+        "id": "pust",
+        "name": "Drumhead Skin (Pūst)",
+        "persian": "پوست",
+        "material": "Aged Goat or Sheep Skin",
+        "description": "Selected for completely uniform thickness (thinner for solo drums, thicker for orchestral drums) and glued directly onto the outer rim of the large opening with adhesive (chasb or serīsh)."
+      },
+      {
+        "id": "taneh",
+        "name": "Body & Ridges (Taneh & Āj)",
+        "persian": "تنه و عاج",
+        "material": "Walnut, Maple, or Mulberry",
+        "description": "Slightly convex main resonator (~18 cm solo / ~28 cm orchestral). Transverse grooves (āj) prevent slipping on the thigh and can be scraped with a nail or ring for special effects (if not inlaid with khātam-kārī)."
+      },
+      {
+        "id": "nafir",
+        "name": "Neck / Throat (Nafīr / Galū)",
+        "persian": "نفیر (گلو)",
+        "material": "One-Piece Carved Wood (~26 × 18 cm)",
+        "description": "Cylindrical on the outside but flared conically (trumpet-shaped / sheypūrī) on the inside, with the narrower end joining the taneh."
+      },
+      {
+        "id": "dahaneh-kuchak",
+        "name": "Small Opening (Dahāneh-ye Kūchak)",
+        "persian": "دهانه کوچک",
+        "material": "Open Sound Outlet (18–22 cm)",
+        "description": "The open base at the end of the nafīr through which the acoustic vibrations of the struck membrane project outward."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click each striking zone of the Tombak to hear its relative pitch register and see its position on the 3-line percussion staff.",
+    "playAllLabel": "Hear All Striking Zones",
+    "defaultReadout": "Tombak notation maps the three primary drumhead zones—Center (Line 1), Middle (Line 2), and Rim (Line 3)—plus optional wooden-shell effects.",
+    "items": [
+      { "sublabel": "Staff Line 1", "label": "Center (Bass)", "gauge": "Nāḥīyeh-ye Markazī", "hz": 110.00, "wave": "sine", "info": "Line 1 (Center of skin): Deep, resonant bass stroke anchoring the rhythmic cycle." },
+      { "sublabel": "Staff Line 2", "label": "Middle Zone", "gauge": "Nāḥīyeh-ye Mīyānī", "hz": 185.00, "wave": "triangle", "info": "Line 2 (Middle zone): Balanced mid-range tone bridging bass and rim articulations." },
+      { "sublabel": "Staff Line 3", "label": "Rim / Edge", "gauge": "Nāḥīyeh-ye Kenāreh", "hz": 310.00, "wave": "triangle", "info": "Line 3 (Rim of skin): Crisp, high-pitched articulated strokes and rapid finger rolls (rīz)." },
+      { "sublabel": "Shell Effect", "label": "Body / Āj", "gauge": "Wooden Shell & Grooves", "hz": 440.00, "wave": "triangle", "info": "Wooden shell & ridges (āj): Struck or scraped with a fingernail/ring for percussive color." }
+    ]
+  }
+}

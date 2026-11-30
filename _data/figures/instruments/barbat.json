@@ -1,0 +1,61 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Barbaṭ (Oud) to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "kaseh",
+        "name": "Soundbox (Kāseh)",
+        "persian": "کاسه طنینی",
+        "material": "Mulberry, Betel, or Ebony Ribs",
+        "description": "Large half-pear-shaped resonator assembled from multiple joined wooden ribs (tark-hā) converging at the base and the neck joint."
+      },
+      {
+        "id": "safheh",
+        "name": "Soundboard & Rosettes",
+        "persian": "صفحه رو",
+        "material": "Pine Wood (Kāj) & Bone",
+        "description": "Pine top plate chosen for optimal acoustic projection, fitted with one large and two small pierced bone rosettes plus an oval wood/bone pickguard near the bridge."
+      },
+      {
+        "id": "pol",
+        "name": "Internal Braces (Pol)",
+        "persian": "پل‌ها",
+        "material": "5 Horizontal Wooden Braces",
+        "description": "Glued horizontally across five points on the underside of the soundboard to resist string tension and prevent warping."
+      },
+      {
+        "id": "kharak",
+        "name": "Bridge & Tailpiece (Kharak)",
+        "persian": "خرک و سیم‌گیر",
+        "material": "Wood (~10 cm) + Wood/Pearl Shim",
+        "description": "Positioned on the lower soundboard with shallow grooves; strings either tie directly through holes in the bridge or pass to an end tailpiece. Separated from the top by a thin wood or mother-of-pearl strip."
+      },
+      {
+        "id": "dasteh",
+        "name": "Fretless Neck (Dasteh)",
+        "persian": "دسته",
+        "material": "Wood (~1/3 Bowl Length, ~10 cm dia.)",
+        "description": "Short, unfretted neck (historically fretted; decorative inlays sometimes resemble fret lines) allowing unrestricted microtonal intonation."
+      },
+      {
+        "id": "sarpanjeh",
+        "name": "Pegbox & Pegs (Sarpanjeh)",
+        "persian": "سرپنجه و گوشی‌ها",
+        "material": "Wood (10 Pegs, 5 per Side)",
+        "description": "Hollow pegbox angled slightly backward from the neck, separated by a thin 1 mm wooden nut (sheyṭānak) and fitted with 10 wide-headed wooden tuning pegs."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click any open course to hear sounding Barbaṭ pitches (one octave lower than treble-clef notation) arranged in descending fourths.",
+    "playAllLabel": "Strum All 5 Open Courses",
+    "defaultReadout": "Standard Barbaṭ tuning (sounding pitches, 1 octave below written treble clef): C3, G2, D2, A1, and low bass E1/F1.",
+    "items": [
+      { "sublabel": "Strings 1–2", "label": "C3 (Written C4)", "gauge": "Unison Pair · Nylon/Gut", "hz": 130.81, "info": "1st & 2nd strings: highest melodic course, sounding C3 (notated as C4)." },
+      { "sublabel": "Strings 3–4", "label": "G2 (Written G3)", "gauge": "Unison Pair · Nylon/Gut", "hz": 98.00, "info": "3rd & 4th strings: tuned a perfect fourth below the 1st/2nd course." },
+      { "sublabel": "Strings 5–6", "label": "D2 (Written D3)", "gauge": "Unison Pair · Nylon/Wound", "hz": 73.42, "info": "5th & 6th strings: tuned a perfect fourth below the 3rd/4th course." },
+      { "sublabel": "Strings 7–8", "label": "A1 (Written A2)", "gauge": "Unison Pair · Metal-Wound", "hz": 55.00, "info": "7th & 8th strings: metal-wound bass course, a perfect fourth below the 5th/6th course." },
+      { "sublabel": "Strings 9–10", "label": "F1 (Written F2)", "gauge": "Bass Pair or Single Vākhān", "hz": 43.65, "info": "9th & 10th strings: lowest bass/vākhān course (sometimes strung singly); retuned by dastgāh." }
+    ]
+  }
+}

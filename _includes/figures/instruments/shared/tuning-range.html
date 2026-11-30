@@ -1,0 +1,25 @@
+{% assign fig = site.data.figures.instruments[include.slug].tuningRange %}
+<figure class="interactive-figure inst-tuning-figure" id="inst-tuning-{{ include.slug }}">
+  <div class="inst-tuning-strip">
+    {% for item in fig.items %}
+      <button
+        type="button"
+        class="inst-tone-pill"
+        data-inst-hz="{{ item.hz }}"
+        data-inst-wave="{{ item.wave | default: 'triangle' }}"
+        data-inst-info="{{ item.info | escape }}"
+      >
+        <span class="inst-tone-sub">{{ item.sublabel }}</span>
+        <span class="inst-tone-main">{{ item.label }}</span>
+        {% if item.gauge %}<span class="inst-tone-gauge">{{ item.gauge }}</span>{% endif %}
+      </button>
+    {% endfor %}
+  </div>
+
+  <div class="figure-controls">
+    <button type="button" class="audio-btn" data-inst-play-all>▶ {{ fig.playAllLabel | default: "Play All" }}</button>
+  </div>
+
+  <div class="figure-readout" data-inst-readout>{{ fig.defaultReadout }}</div>
+  <figcaption>{{ fig.caption }}</figcaption>
+</figure>

@@ -1,0 +1,29 @@
+{% assign fig = site.data.figures.instruments[include.slug].anatomy %}
+<figure class="interactive-figure inst-anatomy-figure" id="inst-anatomy-{{ include.slug }}">
+  <div class="inst-parts-grid" role="tablist" aria-label="Instrument anatomy">
+    {% for part in fig.parts %}
+      <button
+        type="button"
+        class="audio-btn inst-part-btn{% if forloop.first %} active{% endif %}"
+        data-inst-part="{{ part.id }}"
+        role="tab"
+        aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+      >{{ part.name }}</button>
+    {% endfor %}
+  </div>
+
+  <div class="inst-part-panels">
+    {% for part in fig.parts %}
+      <div class="inst-part-panel{% unless forloop.first %} is-hidden{% endunless %}" data-inst-panel="{{ part.id }}">
+        <div class="inst-part-title">
+          <strong>{{ part.name }}</strong>
+          {% if part.persian %}<span class="inst-persian">({{ part.persian }})</span>{% endif %}
+          {% if part.material %}<span class="inst-chip">{{ part.material }}</span>{% endif %}
+        </div>
+        <p class="inst-part-desc">{{ part.description }}</p>
+      </div>
+    {% endfor %}
+  </div>
+
+  <figcaption>{{ fig.caption }}</figcaption>
+</figure>

@@ -1,0 +1,60 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Kamāncheh to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "kaseh",
+        "name": "Soundbox (Kāseh)",
+        "persian": "کاسه طنینی",
+        "material": "Walnut, Mulberry, or Maple",
+        "description": "Nearly spherical hollow wooden bowl with an open top covered by stretched skin, often inlaid with mother-of-pearl or bone. Some regional models leave the back open for louder projection."
+      },
+      {
+        "id": "pust",
+        "name": "Skin Membrane (Pūst)",
+        "persian": "پوست",
+        "material": "Thin Deer, Goat, or Lamb Skin",
+        "description": "Stretched over the upper opening of the bowl to receive string vibrations directly from the bridge."
+      },
+      {
+        "id": "kharak",
+        "name": "Slanted Bridge (Kharak)",
+        "persian": "خرک",
+        "material": "Wood or Bone (~4 × 2 cm)",
+        "description": "Rests on the skin on two small feet and is placed slightly angled so the 1st string has a shorter vibrating length and the 4th string a longer one."
+      },
+      {
+        "id": "dasteh",
+        "name": "Fretless Neck (Dasteh)",
+        "persian": "دسته",
+        "material": "Solid Wood (~25 × 3 cm)",
+        "description": "Turned as an inverted cone (tapering narrower where it meets the bowl) with no frets, enabling continuous microtonal intonation and expressive slides (mālesh)."
+      },
+      {
+        "id": "sarpanjeh",
+        "name": "Pegbox & Finial (Sarpanjeh & Ṣorāḥī)",
+        "persian": "سرپنجه و صراحی",
+        "material": "Wood (4 Pegs, 2 per Side)",
+        "description": "Hollow pegbox above the bone/wood nut (sheyṭānak) housing four wide-headed wooden pegs, crowned by an ornamental finial called ṣorāḥī, tāj, or tang."
+      },
+      {
+        "id": "payeh",
+        "name": "Tailpiece & Spike (Sīm-gīr & Pāyeh)",
+        "persian": "سیم‌گیر و پایه",
+        "material": "Metal Rod (~10 cm) & Tailpiece",
+        "description": "A removable 10 cm metal spike screws into the base of the bowl with a wide foot resting on the thigh or floor, allowing the player to pivot the instrument smoothly while bowing."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click any open string to hear a standard Kamāncheh tuning in fourths/fifths (E4 / A3 / D3 / A2) and inspect its register role.",
+    "playAllLabel": "Bow All 4 Open Strings",
+    "defaultReadout": "Standard Kamāncheh tuning uses 4 metal (violin) strings tuned in perfect 4ths or 5ths, spanning nearly 3 octaves (notated a whole tone higher than plucked instruments).",
+    "items": [
+      { "sublabel": "String 1 (High)", "label": "E4 (Mī)", "gauge": "Metal · Violin E/A", "hz": 329.63, "wave": "sawtooth", "info": "1st string: highest melodic string; upper positions extend the compass by roughly another octave." },
+      { "sublabel": "String 2", "label": "A3 (Lā)", "gauge": "Metal · Perfect 5th/4th Below", "hz": 220.00, "wave": "sawtooth", "info": "2nd string: core middle melodic register." },
+      { "sublabel": "String 3", "label": "D3 (Re)", "gauge": "Metal · Perfect 5th/4th Below", "hz": 146.83, "wave": "sawtooth", "info": "3rd string: warm lower-middle register, frequently paired with open-string drones (vākhān)." },
+      { "sublabel": "String 4 (Low)", "label": "A2 (Lā)", "gauge": "Metal-Wound Bass", "hz": 110.00, "wave": "sawtooth", "info": "4th string: lowest bass string, retuned to match the tonal center of different dastgāhs." }
+    ]
+  }
+}

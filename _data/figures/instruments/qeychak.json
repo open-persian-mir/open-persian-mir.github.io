@@ -1,0 +1,60 @@
+{
+  "anatomy": {
+    "caption": "Click each part of the Qeychak to inspect its materials, dimensions, and acoustic role.",
+    "parts": [
+      {
+        "id": "kaseh",
+        "name": "Soundbox (Kāseh)",
+        "persian": "کاسه طنینی",
+        "material": "One-Piece Walnut or Mulberry",
+        "description": "Carved from a single block of hardwood; two deep side indentations divide it into a larger open-faced upper chamber and a smaller lower chamber covered with skin."
+      },
+      {
+        "id": "pust",
+        "name": "Skin Membrane (Pūst)",
+        "persian": "پوست",
+        "material": "Sheep or Deer Skin",
+        "description": "Stretched over the smaller lower chamber to support the bridge and project the instrument's warm, resonant timbre."
+      },
+      {
+        "id": "kharak",
+        "name": "Bridge (Kharak)",
+        "persian": "خرک",
+        "material": "Wood or Bone (~2 cm tall)",
+        "description": "Rests on two small feet atop the lower-chamber skin, with top grooves separating the four metal strings."
+      },
+      {
+        "id": "dasteh",
+        "name": "Fretless Neck (Dasteh)",
+        "persian": "دسته",
+        "material": "One-Piece Hardwood",
+        "description": "Short, unfretted neck carved integrally with the body and extending halfway over the open upper chamber, allowing unrestricted microtonal intonation."
+      },
+      {
+        "id": "sarpanjeh",
+        "name": "Pegbox, Finial & Pegs",
+        "persian": "سرپنجه، تاج و گوشی‌ها",
+        "material": "Wood (4 Pegs, 2 per Side)",
+        "description": "Small hollow pegbox above a narrow wooden nut (sheyṭānak), housing four wide-headed wooden pegs and topped by a backward-curving finial (tāj)."
+      },
+      {
+        "id": "simgir",
+        "name": "Tailpiece (Sīm-gīr)",
+        "persian": "سیم‌گیر",
+        "material": "Wood or Metal",
+        "description": "Small anchor mounted at the bottom of the lower bowl securing the knotted ends of all four strings (often paired with fine tuners / tāndon)."
+      }
+    ]
+  },
+  "tuningRange": {
+    "caption": "Click any open string to hear a standard Qeychak tuning in descending perfect fifths (A4 / D4 / G3 / C3) and inspect its register role.",
+    "playAllLabel": "Bow All 4 Open Strings",
+    "defaultReadout": "Standard Qeychak strings (~33 cm vibrating length) are tuned in descending perfect fifths across a ~2-octave compass, with the 3rd and 4th strings retuned by dastgāh.",
+    "items": [
+      { "sublabel": "String 1 (High)", "label": "A4 (Lā)", "gauge": "Metal · Top String", "hz": 440.00, "wave": "sawtooth", "info": "1st string: bright upper melodic string of the standard Qeychak." },
+      { "sublabel": "String 2", "label": "D4 (Re)", "gauge": "Metal · 5th Below", "hz": 293.66, "wave": "sawtooth", "info": "2nd string: tuned a perfect fifth below the 1st string." },
+      { "sublabel": "String 3", "label": "G3 (Sol)", "gauge": "Metal · Variable by Mode", "hz": 196.00, "wave": "sawtooth", "info": "3rd string: tuned a perfect fifth below the 2nd string; retuned as needed for different dastgāhs." },
+      { "sublabel": "String 4 (Low)", "label": "C3 (Do)", "gauge": "Thick Metal-Wound · Variable", "hz": 130.81, "wave": "sawtooth", "info": "4th string: thicker metal-wound bass string, tuned a perfect fifth below the 3rd string (variable by mode)." }
+    ]
+  }
+}

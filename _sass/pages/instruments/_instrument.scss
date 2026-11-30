@@ -1,0 +1,89 @@
+// _sass/pages/instruments/_instrument.scss
+.inst-anatomy-figure {
+  .inst-parts-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .inst-part-panel {
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    border: 1px solid rgba(120, 90, 60, 0.28);
+    background: rgba(255, 255, 255, 0.5);
+
+    &.is-hidden {
+      display: none;
+    }
+  }
+
+  .inst-part-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .inst-chip {
+    font-size: 0.78rem;
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
+    background: rgba(124, 45, 18, 0.12);
+    border: 1px solid rgba(124, 45, 18, 0.25);
+  }
+
+  .inst-part-desc {
+    margin: 0;
+  }
+}
+
+.inst-tuning-figure {
+  .inst-tuning-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .inst-tone-pill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.55rem 0.45rem;
+    border-radius: 8px;
+    border: 1px solid rgba(120, 90, 60, 0.32);
+    background: rgba(255, 255, 255, 0.55);
+    cursor: pointer;
+    font: inherit;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+
+    &:hover {
+      border-color: #7c2d12;
+    }
+
+    &.is-lit {
+      background: #7c2d12;
+      color: #fff;
+      border-color: #7c2d12;
+      transform: translateY(-2px);
+    }
+  }
+
+  .inst-tone-sub {
+    font-size: 0.72rem;
+    opacity: 0.75;
+  }
+
+  .inst-tone-main {
+    font-weight: 700;
+    font-size: 0.96rem;
+    margin: 0.1rem 0;
+  }
+
+  .inst-tone-gauge {
+    font-size: 0.72rem;
+    opacity: 0.8;
+  }
+}
