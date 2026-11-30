@@ -1,0 +1,84 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Navā-ye Sol, or play both conjunct dāngs (ج ج ط + ط ب ط) ascending and descending.",
+    "defaultReadout": "Shāhed and Khātemeh coincide on G (the boundary between both dāngs), with Āghāz on F and Īst on E-koron.",
+    "dangs": [
+      { "name": "1st Dāng", "formula": "ج – ج – ط" },
+      { "name": "2nd Dāng", "formula": "ط – ب – ط" }
+    ],
+    "notes": [
+      { "dang": "D1", "label": "D3", "hz": 146.83, "roles": [], "info": "D3: Bottom pitch of the 1st dāng." },
+      { "dang": "D1", "label": "E3", "accidental": "koron", "hz": 160.12, "roles": ["ی"], "info": "E3-koron (Īst ی): 3rd degree below Shāhed; serves as the primary temporary pause in lower phrases." },
+      { "dang": "D1", "label": "F3", "hz": 174.61, "roles": ["آ"], "info": "F3 (Āghāz آ): 2nd degree below Shāhed; standard opening pitch of Darāmad-e Navā." },
+      { "dang": "D1/D2", "label": "G3", "hz": 196.00, "roles": ["ش", "خ"], "info": "G3 (Shāhed ش / Khātemeh خ): 4th degree of the 1st dāng; boundary between both dāngs and tonal home of Navā-ye Sol." },
+      { "dang": "D2", "label": "A3", "hz": 220.00, "roles": [], "info": "A3♮: Whole tone (ط) above G3—distinguishes Navā's 2nd dāng from Shūr's A-koron." },
+      { "dang": "D2", "label": "B♭3", "hz": 233.08, "roles": [], "info": "B♭3: Semitone (ب) above A3♮." },
+      { "dang": "D2", "label": "C4", "hz": 261.63, "roles": [], "info": "C4: Top of the 2nd dāng (whole tone ط above B♭3)." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear the melodic circulation (gardesh-e naghamāt) of Darāmad-e Navā alongside its signature Forūd-e Navā cadential model.",
+    "defaultReadout": "Click Play Contour to hear the opening circulation and Forūd of Dastgāh-e Navā.",
+    "examples": [
+      {
+        "title": "Gardesh-e Naghamāt in Darāmad-e Navā (Sol)",
+        "description": "Opens on F3 (آ), dips to E3-koron (ی), establishes G3 (ش), rises into the 2nd dāng (A3–B♭3–C4), and resolves cleanly on G3 (خ).",
+        "notes": [
+          { "label": "F3", "hz": 174.61, "dur": 0.30, "role": "آ" },
+          { "label": "E3", "accidental": "koron", "hz": 160.12, "dur": 0.28, "role": "ی" },
+          { "label": "F3", "hz": 174.61, "dur": 0.28 },
+          { "label": "G3", "hz": 196.00, "dur": 0.48, "role": "ش" },
+          { "label": "F3", "hz": 174.61, "dur": 0.28 },
+          { "label": "E3", "accidental": "koron", "hz": 160.12, "dur": 0.30 },
+          { "label": "G3", "hz": 196.00, "dur": 0.46, "role": "ش" },
+          { "label": "A3", "hz": 220.00, "dur": 0.28 },
+          { "label": "B♭3", "hz": 233.08, "dur": 0.30 },
+          { "label": "C4", "hz": 261.63, "dur": 0.32 },
+          { "label": "B♭3", "hz": 233.08, "dur": 0.28 },
+          { "label": "A3", "hz": 220.00, "dur": 0.30 },
+          { "label": "G3", "hz": 196.00, "dur": 0.44, "role": "ش" },
+          { "label": "F3", "hz": 174.61, "dur": 0.30 },
+          { "label": "G3", "hz": 196.00, "dur": 0.70, "role": "خ" }
+        ]
+      },
+      {
+        "title": "Sarmashq-e Forūd-e Navā (Cadential Model)",
+        "description": "The signature Navā forūd: ascends from F3 through G3, A3, and B♭3 to C4, then steps down through A3 and F3 to settle on G3 (خ).",
+        "notes": [
+          { "label": "F3", "hz": 174.61, "dur": 0.28 },
+          { "label": "G3", "hz": 196.00, "dur": 0.28 },
+          { "label": "A3", "hz": 220.00, "dur": 0.28 },
+          { "label": "B♭3", "hz": 233.08, "dur": 0.32 },
+          { "label": "C4", "hz": 261.63, "dur": 0.36 },
+          { "label": "A3", "hz": 220.00, "dur": 0.32 },
+          { "label": "F3", "hz": 174.61, "dur": 0.32 },
+          { "label": "G3", "hz": 196.00, "dur": 0.72, "role": "خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Dastgāh-e Navā across its three standard transposition bases (mabnā-hā).",
+    "referenceFreqs": [174.61, 160.12, 174.61, 196.00, 220.00, 233.08, 220.00, 196.00],
+    "bases": [
+      {
+        "label": "Navā-ye Sol (G) — Standard",
+        "semitones": 0,
+        "note": "Reference base (Shāhed & Khātemeh = G).",
+        "tuning": ""
+      },
+      {
+        "label": "Navā-ye Do (C)",
+        "semitones": 5,
+        "note": "Transposed up a perfect 4th (Shāhed & Khātemeh = C).",
+        "tuning": ""
+      },
+      {
+        "label": "Navā-ye Re (D)",
+        "semitones": 7,
+        "note": "Transposed up a perfect 5th (Shāhed & Khātemeh = D).",
+        "tuning": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Bayāt-e Eṣfahān-e Do, or play both conjunct dāngs (ج هـ ب + ط ب ط) ascending and descending.",
+    "defaultReadout": "Shāhed (ش), Āghāz (آ), and independent Khātemeh (خ) coincide on C5 at the dāng boundary, with Īst (ی) on A4-koron and Homāyūn's Khātemeh on G4.",
+    "dangs": [
+      { "name": "1st Dāng", "formula": "ج – هـ – ب" },
+      { "name": "2nd Dāng", "formula": "ط – ب – ط" }
+    ],
+    "notes": [
+      { "dang": "D1", "label": "G4", "hz": 392.00, "roles": ["(خ)"], "info": "G4 (Homāyūn Khātemeh): Final resting pitch when Bayāt-e Eṣfahān returns to its parent dastgāh, Homāyūn." },
+      { "dang": "D1", "label": "A4", "accidental": "koron", "hz": 427.47, "roles": ["ی"], "info": "A4-koron (Īst ی): Same pitch as Homāyūn's Shāhed; serves as the primary temporary pause." },
+      { "dang": "D1", "label": "B4+", "accidental": "koron", "hz": 486.80, "roles": [], "info": "B4-koron+ (~486.8 Hz): Traditionally tuned slightly higher than B-koron; often raised to B♮ (493.9 Hz) in modern performance." },
+      { "dang": "D1/D2", "label": "C5", "hz": 523.25, "roles": ["ش", "آ", "خ"], "info": "C5 (Shāhed ش / Āghāz آ / Khātemeh خ): 3rd degree above Homāyūn's Shāhed; boundary between both dāngs and independent finalis." },
+      { "dang": "D2", "label": "D5", "hz": 587.33, "roles": [], "info": "D5: Whole tone (ط) above C5 in the 2nd dāng." },
+      { "dang": "D2", "label": "E♭5", "hz": 622.25, "roles": [], "info": "E♭5: Semitone (ب) above D5, giving Eṣfahān its characteristic minor-3rd upper color." },
+      { "dang": "D2", "label": "F5", "hz": 698.46, "roles": [], "info": "F5: Top of the 2nd dāng (whole tone ط above E♭5)." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear the characteristic melodic circulation (gardesh-e naghamāt) of Darāmad-e Bayāt-e Eṣfahān around C5 (ش) with its expressive leading-tone inflection on B4-koron+.",
+    "defaultReadout": "Click Play Contour to hear the opening melodic arc of Darāmad-e Bayāt-e Eṣfahān.",
+    "examples": [
+      {
+        "title": "Gardesh-e Naghamāt in Darāmad-e Bayāt-e Eṣfahān (Do)",
+        "description": "Opens on C5 (آ / ش), dips to B4-koron+ and A4-koron (ی), weaves through G4 back up to C5, and resolves cleanly on C5 (خ).",
+        "notes": [
+          { "label": "C5", "hz": 523.25, "dur": 0.40, "role": "آ/ش" },
+          { "label": "B4+", "accidental": "koron", "hz": 486.80, "dur": 0.28 },
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.34, "role": "ی" },
+          { "label": "G4", "hz": 392.00, "dur": 0.36 },
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.28 },
+          { "label": "B4+", "accidental": "koron", "hz": 486.80, "dur": 0.30 },
+          { "label": "C5", "hz": 523.25, "dur": 0.48, "role": "ش" },
+          { "label": "D5", "hz": 587.33, "dur": 0.32 },
+          { "label": "E♭5", "hz": 622.25, "dur": 0.34 },
+          { "label": "D5", "hz": 587.33, "dur": 0.30 },
+          { "label": "C5", "hz": 523.25, "dur": 0.44, "role": "ش" },
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.32, "role": "ی" },
+          { "label": "B4+", "accidental": "koron", "hz": 486.80, "dur": 0.32 },
+          { "label": "C5", "hz": 523.25, "dur": 0.72, "role": "خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Bayāt-e Eṣfahān across its standard and rare transposition bases (mabnā-hā).",
+    "referenceFreqs": [392.00, 427.47, 486.80, 523.25, 587.33, 622.25, 587.33, 523.25],
+    "bases": [
+      {
+        "label": "Bayāt-e Eṣfahān-e Do (C) — Standard",
+        "semitones": 0,
+        "note": "Most common reference base, derived from Homāyūn-e Lā-koron.",
+        "tuning": ""
+      },
+      {
+        "label": "Bayāt-e Eṣfahān-e Sol (G)",
+        "semitones": -5,
+        "note": "Very common transposition (used in Mirzā Abdollāh's radif).",
+        "tuning": ""
+      },
+      {
+        "label": "Bayāt-e Eṣfahān-e Fā (F)",
+        "semitones": -7,
+        "note": "Very common transposition (Shāhed = F).",
+        "tuning": ""
+      },
+      {
+        "label": "Bayāt-e Eṣfahān-e Re (D)",
+        "semitones": 2,
+        "note": "Rare transposition (Shāhed = D).",
+        "tuning": ""
+      },
+      {
+        "label": "Bayāt-e Eṣfahān-e Lā (A)",
+        "semitones": -3,
+        "note": "Rare transposition (Shāhed = A).",
+        "tuning": ""
+      }
+    ]
+  }
+}

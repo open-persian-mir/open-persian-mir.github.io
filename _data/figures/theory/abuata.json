@@ -1,0 +1,85 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Abū'aṭā-ye Lā-koron, or play both conjunct dāngs (ج ج ط + ط ب ط) ascending and descending.",
+    "defaultReadout": "Abū'aṭā has two Shāheds (A-koron and C), which also serve as Āghāz degrees, an Īst on A-koron, and resolves to Shūr's Khātemeh (G).",
+    "dangs": [
+      { "name": "1st Dāng", "formula": "ج – ج – ط" },
+      { "name": "2nd Dāng", "formula": "ط – ب – ط" }
+    ],
+    "notes": [
+      { "dang": "Ext", "label": "F4", "hz": 349.23, "roles": [], "optional": true, "info": "F4: Lower neighbor below Shūr's tonic G4, touched briefly in cadential approaches." },
+      { "dang": "D1", "label": "G4", "hz": 392.00, "roles": ["خ"], "info": "G4 (Khātemeh خ): Same pitch class as Shūr's Shāhed; provides final resolution in the Forūd to Shūr." },
+      { "dang": "D1", "label": "A4", "accidental": "koron", "hz": 427.47, "roles": ["ش", "ی", "آ"], "info": "A4-koron (Shāhed ش / Īst ی / Āghāz آ): 2nd degree above Shūr's Shāhed; primary resting pause and lower focal pole." },
+      { "dang": "D1", "label": "B♭4", "hz": 466.16, "roles": [], "info": "B♭4: 3rd degree above Shūr's Shāhed, linking A4-koron and C5." },
+      { "dang": "D1/D2", "label": "C5", "hz": 523.25, "roles": ["ش", "آ"], "info": "C5 (Shāhed ش / Āghāz آ): 4th degree above Shūr's Shāhed; sits on the boundary between both dāngs as the upper focal pole." },
+      { "dang": "D2", "label": "D5", "hz": 587.33, "roles": [], "info": "D5: Whole tone (ط) above C5 in the 2nd dāng." },
+      { "dang": "D2", "label": "E♭5", "hz": 622.25, "roles": [], "info": "E♭5: Semitone (ب) above D5." },
+      { "dang": "D2", "label": "F5", "hz": 698.46, "roles": [], "info": "F5: Top of the 2nd dāng (whole tone ط above E♭5)." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear the characteristic melodic circulation (gardesh-e naghamāt) of Darāmad-e Abū'aṭā between its two Shāheds (A-koron and C), followed by the Forūd back to Shūr (G).",
+    "defaultReadout": "Click Play Contour to hear the Abū'aṭā melodic arc and its Forūd to Shūr.",
+    "examples": [
+      {
+        "title": "Gardesh-e Naghamāt in Darāmad-e Abū'aṭā & Forūd to Shūr",
+        "description": "Centers on C5 (ش) and A4-koron (ش / ی), touches D5 in the upper dāng, pauses on A4-koron, and resolves down to G4 (خ) in the Forūd to Shūr.",
+        "notes": [
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.36, "role": "آ/ش" },
+          { "label": "B♭4", "hz": 466.16, "dur": 0.30 },
+          { "label": "C5", "hz": 523.25, "dur": 0.48, "role": "ش" },
+          { "label": "D5", "hz": 587.33, "dur": 0.32 },
+          { "label": "C5", "hz": 523.25, "dur": 0.42, "role": "ش" },
+          { "label": "B♭4", "hz": 466.16, "dur": 0.30 },
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.56, "role": "ش/ی" },
+          { "label": "B♭4", "hz": 466.16, "dur": 0.28 },
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.32, "role": "ش" },
+          { "label": "F4", "hz": 349.23, "dur": 0.28 },
+          { "label": "G4", "hz": 392.00, "dur": 0.72, "role": "خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Abū'aṭā across its standard transposition bases (mabnā-hā), each paired with its corresponding parent Shūr base.",
+    "referenceFreqs": [427.47, 466.16, 523.25, 587.33, 523.25, 466.16, 427.47, 392.00],
+    "bases": [
+      {
+        "label": "Abū'aṭā-ye Lā-koron (A-koron) — Standard",
+        "semitones": 0,
+        "note": "Reference base, derived from Shūr-e Sol (G).",
+        "tuning": ""
+      },
+      {
+        "label": "Abū'aṭā-ye Sī-koron (B-koron)",
+        "semitones": 2,
+        "note": "Common transposition: derived from Shūr-e Lā (A).",
+        "tuning": ""
+      },
+      {
+        "label": "Abū'aṭā-ye Mī-koron (E-koron)",
+        "semitones": 7,
+        "note": "Common transposition: derived from Shūr-e Re (D).",
+        "tuning": ""
+      },
+      {
+        "label": "Abū'aṭā-ye Re-koron (D-koron)",
+        "semitones": 5,
+        "note": "Occasional transposition: derived from Shūr-e Do (C).",
+        "tuning": ""
+      },
+      {
+        "label": "Abū'aṭā-ye Fā-sori (F-sori)",
+        "semitones": 9,
+        "note": "Occasional transposition: derived from Shūr-e Mī (E).",
+        "tuning": ""
+      },
+      {
+        "label": "Abū'aṭā-ye Do-sori (C-sori)",
+        "semitones": 4,
+        "note": "Occasional transposition: derived from Shūr-e Sī (B).",
+        "tuning": ""
+      }
+    ]
+  }
+}

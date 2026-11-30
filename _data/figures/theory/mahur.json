@@ -1,0 +1,69 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Māhūr-e Do, or play both conjunct symmetrical dāngs (ط ط ب + ط ط ب) ascending and descending.",
+    "defaultReadout": "Shāhed (ش), Khātemeh (خ), and Āghāz (آ) all coincide on C4 at the boundary between both dāngs, with Īst (ی) on G3.",
+    "dangs": [
+      { "name": "1st Dāng", "formula": "ط – ط – ب" },
+      { "name": "2nd Dāng", "formula": "ط – ط – ب" }
+    ],
+    "notes": [
+      { "dang": "D1", "label": "G3", "hz": 196.00, "roles": ["ی"], "info": "G3 (Īst ی): 4th degree below Shāhed; bottom of the 1st dāng and primary lower resting pause." },
+      { "dang": "D1", "label": "A3", "hz": 220.00, "roles": [], "info": "A3: Whole tone (ط) above G3." },
+      { "dang": "D1", "label": "B3", "hz": 246.94, "roles": [], "info": "B3: Leading tone (semitone ب below C4)." },
+      { "dang": "D1/D2", "label": "C4", "hz": 261.63, "roles": ["ش", "خ", "آ"], "info": "C4 (Shāhed ش / Khātemeh خ / Āghāz آ): 4th degree of the 1st dāng; boundary between both dāngs and tonal home of Māhūr-e Do." },
+      { "dang": "D2", "label": "D4", "hz": 293.66, "roles": [], "info": "D4: Whole tone (ط) above C4." },
+      { "dang": "D2", "label": "E4", "hz": 329.63, "roles": [], "info": "E4: Major 3rd above C4 (whole tone ط above D4)." },
+      { "dang": "D2", "label": "F4", "hz": 349.23, "roles": [], "info": "F4: Top of the 2nd dāng (semitone ب above E4)." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear the characteristic melodic circulation (gardesh-e naghamāt) of Darāmad-e Māhūr around C4 (ش/خ), dipping to G3 (ی) and rising into the 2nd dāng.",
+    "defaultReadout": "Click Play Contour to hear the opening melodic arc of Darāmad-e Māhūr.",
+    "examples": [
+      {
+        "title": "Gardesh-e Naghamāt in Darāmad-e Māhūr (Do)",
+        "description": "Opens on C4 (آ / ش), descends through B3 and A3 to pause on G3 (ی), rises through C4–D4–E4–F4, and resolves cleanly on C4 (خ).",
+        "notes": [
+          { "label": "C4", "hz": 261.63, "dur": 0.40, "role": "آ/ش" },
+          { "label": "B3", "hz": 246.94, "dur": 0.28 },
+          { "label": "C4", "hz": 261.63, "dur": 0.42, "role": "ش" },
+          { "label": "A3", "hz": 220.00, "dur": 0.28 },
+          { "label": "G3", "hz": 196.00, "dur": 0.48, "role": "ی" },
+          { "label": "A3", "hz": 220.00, "dur": 0.28 },
+          { "label": "B3", "hz": 246.94, "dur": 0.28 },
+          { "label": "C4", "hz": 261.63, "dur": 0.44, "role": "ش" },
+          { "label": "D4", "hz": 293.66, "dur": 0.30 },
+          { "label": "E4", "hz": 329.63, "dur": 0.34 },
+          { "label": "F4", "hz": 349.23, "dur": 0.36 },
+          { "label": "E4", "hz": 329.63, "dur": 0.30 },
+          { "label": "D4", "hz": 293.66, "dur": 0.32 },
+          { "label": "C4", "hz": 261.63, "dur": 0.72, "role": "خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Dastgāh-e Māhūr across its three standard transposition bases (mabnā-hā).",
+    "referenceFreqs": [196.00, 220.00, 246.94, 261.63, 293.66, 329.63, 349.23, 329.63, 293.66, 261.63],
+    "bases": [
+      {
+        "label": "Māhūr-e Do (C) — Standard",
+        "semitones": 0,
+        "note": "Reference base (Shāhed & Khātemeh = C, Īst = G).",
+        "tuning": ""
+      },
+      {
+        "label": "Māhūr-e Fā (F)",
+        "semitones": 5,
+        "note": "Transposed up a perfect 4th (Shāhed & Khātemeh = F, Īst = C).",
+        "tuning": ""
+      },
+      {
+        "label": "Māhūr-e Sol (G)",
+        "semitones": 7,
+        "note": "Transposed up a perfect 5th (Shāhed & Khātemeh = G, Īst = D).",
+        "tuning": ""
+      }
+    ]
+  }
+}

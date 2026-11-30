@@ -1,0 +1,21 @@
+{% assign fig = site.data.figures.theory[include.slug].transposer %}
+<figure class="interactive-figure mq-transposer-figure" id="mq-transposer-{{ include.slug }}">
+  <div class="figure-controls mq-base-btns" role="group" aria-label="Transposition bases">
+    {% for b in fig.bases %}
+      <button
+        type="button"
+        class="audio-btn{% if forloop.first %} active{% endif %}"
+        data-mq-base-shift="{{ b.semitones }}"
+        data-mq-base-note="{{ b.note | escape }}"
+        data-mq-base-tuning="{{ b.tuning | default: '' | escape }}"
+      >{{ b.label }}</button>
+    {% endfor %}
+  </div>
+
+  <div class="figure-controls">
+    <button type="button" class="audio-btn" data-mq-play-transposed data-base-freqs="{{ fig.referenceFreqs | join: ',' }}">▶ Hear Selected Base</button>
+  </div>
+
+  <div class="figure-readout" data-mq-transposer-readout>{{ fig.bases.first.note }}{% if fig.bases.first.tuning %} · <strong>Tār Tuning:</strong> {{ fig.bases.first.tuning }}{% endif %}</div>
+  <figcaption>{{ fig.caption }}</figcaption>
+</figure>

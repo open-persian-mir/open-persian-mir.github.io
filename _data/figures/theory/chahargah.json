@@ -1,0 +1,82 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Chahārgāh-e Do, or play both conjunct symmetrical dāngs (ج هـ ب + ج هـ ب) ascending and descending.",
+    "defaultReadout": "Shāhed (ش) and Khātemeh (خ) coincide on C4 at the boundary between both dāngs, with Āghāz (آ) on A3-koron.",
+    "dangs": [
+      { "name": "1st Dāng", "formula": "ج – هـ – ب" },
+      { "name": "2nd Dāng", "formula": "ج – هـ – ب" }
+    ],
+    "notes": [
+      { "dang": "D1", "label": "G3", "hz": 196.00, "roles": [], "info": "G3: Bottom pitch of the 1st dāng." },
+      { "dang": "D1", "label": "A3", "accidental": "koron", "hz": 213.74, "roles": ["آ"], "info": "A3-koron (Āghāz آ): 3rd degree below Shāhed; standard opening pitch of Darāmad-e Chahārgāh." },
+      { "dang": "D1", "label": "B3", "hz": 246.94, "roles": [], "info": "B3♮: Creates the wide bīshtarīn (هـ) above A3-koron and a strong leading-tone semitone (ب) into C4." },
+      { "dang": "D1/D2", "label": "C4", "hz": 261.63, "roles": ["ش", "خ"], "info": "C4 (Shāhed ش / Khātemeh خ): 4th degree of the 1st dāng; boundary between both dāngs and tonal home of Chahārgāh-e Do." },
+      { "dang": "D2", "label": "D4", "accidental": "koron", "hz": 285.30, "roles": [], "info": "D4-koron: Characteristic neutral 2nd (ج) above C4." },
+      { "dang": "D2", "label": "E4", "hz": 329.63, "roles": [], "info": "E4♮: Wide bīshtarīn (هـ) above D4-koron, mirroring the 1st dāng." },
+      { "dang": "D2", "label": "F4", "hz": 349.23, "roles": [], "info": "F4: Top of the 2nd dāng (semitone ب above E4♮)." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear the melodic circulation (gardesh-e naghamāt) of Darāmad-e Chahārgāh alongside one of its signature sarmashqs.",
+    "defaultReadout": "Click Play Contour to hear Chahārgāh's bold neutral-and-augmented intervals resolving to C4.",
+    "examples": [
+      {
+        "title": "Gardesh-e Naghamāt in Darāmad-e Chahārgāh (Do)",
+        "description": "Opens on A3-koron (آ), leaps to C4 (ش), ascends to E4 and D4-koron, returns to C4, and closes via G3–A3-koron–C4 (خ).",
+        "notes": [
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.28, "role": "آ" },
+          { "label": "G3", "hz": 196.00, "dur": 0.24 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.28 },
+          { "label": "C4", "hz": 261.63, "dur": 0.46, "role": "ش" },
+          { "label": "E4", "hz": 329.63, "dur": 0.30 },
+          { "label": "D4", "accidental": "koron", "hz": 285.30, "dur": 0.34 },
+          { "label": "C4", "hz": 261.63, "dur": 0.46, "role": "ش" },
+          { "label": "G3", "hz": 196.00, "dur": 0.30 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.32 },
+          { "label": "C4", "hz": 261.63, "dur": 0.72, "role": "خ" }
+        ]
+      },
+      {
+        "title": "Signature Sarmashq of Chahārgāh",
+        "description": "Characteristic motif alternating between G3 and A3-koron before leaping decisively onto C4 (ش / خ).",
+        "notes": [
+          { "label": "G3", "hz": 196.00, "dur": 0.26 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.28 },
+          { "label": "G3", "hz": 196.00, "dur": 0.26 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.32 },
+          { "label": "C4", "hz": 261.63, "dur": 0.72, "role": "ش/خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Dastgāh-e Chahārgāh across its standard transposition bases (mabnā-hā).",
+    "referenceFreqs": [196.00, 213.74, 246.94, 261.63, 285.30, 329.63, 349.23, 329.63, 285.30, 261.63],
+    "bases": [
+      {
+        "label": "Chahārgāh-e Do (C) — Standard",
+        "semitones": 0,
+        "note": "Most common reference base (Shāhed & Khātemeh = C).",
+        "tuning": ""
+      },
+      {
+        "label": "Chahārgāh-e Re (D)",
+        "semitones": 2,
+        "note": "Very common transposition: up a major 2nd (Shāhed = D).",
+        "tuning": ""
+      },
+      {
+        "label": "Chahārgāh-e Sol (G)",
+        "semitones": 7,
+        "note": "Transposed up a perfect 5th (Shāhed = G).",
+        "tuning": ""
+      },
+      {
+        "label": "Chahārgāh-e Lā (A)",
+        "semitones": 9,
+        "note": "Transposed up a major 6th (Shāhed = A).",
+        "tuning": ""
+      }
+    ]
+  }
+}

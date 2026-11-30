@@ -1,0 +1,131 @@
+// _sass/pages/theory/_maqam.scss
+.mq-dangs-figure {
+  .mq-dang-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .mq-dang-chip {
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    background: rgba(124, 45, 18, 0.1);
+    border: 1px solid rgba(124, 45, 18, 0.25);
+  }
+
+  .mq-note-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(74px, 1fr));
+    gap: 0.45rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .mq-note-pill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.45rem 0.35rem;
+    border-radius: 8px;
+    border: 1px solid rgba(120, 90, 60, 0.3);
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    font: inherit;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+
+    &.has-role {
+      border-color: #7c2d12;
+      background: rgba(124, 45, 18, 0.08);
+    }
+
+    &.is-optional {
+      border-style: dashed;
+      opacity: 0.85;
+    }
+
+    &.is-lit {
+      background: #7c2d12;
+      color: #fff;
+      border-color: #7c2d12;
+      transform: translateY(-2px);
+    }
+  }
+
+  .mq-dang-tag {
+    font-size: 0.7rem;
+    opacity: 0.7;
+  }
+
+  .mq-pitch {
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.12rem;
+  }
+
+  .mq-roles {
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-top: 0.12rem;
+  }
+}
+
+.mq-contour-figure {
+  .mq-contour-row {
+    padding: 0.75rem 0.9rem;
+    border-radius: 8px;
+    border: 1px solid rgba(120, 90, 60, 0.25);
+    margin-bottom: 0.65rem;
+    background: rgba(255, 255, 255, 0.4);
+  }
+
+  .mq-contour-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .mq-contour-notes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .mq-c-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.15rem;
+    padding: 0.22rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.84rem;
+    border: 1px solid rgba(120, 90, 60, 0.28);
+    background: rgba(255, 255, 255, 0.55);
+    transition: background-color 0.15s ease, transform 0.15s ease;
+
+    &.has-role {
+      border-color: #7c2d12;
+      background: rgba(124, 45, 18, 0.08);
+      font-weight: 700;
+    }
+
+    &.is-lit {
+      background: #7c2d12;
+      color: #fff;
+      border-color: #7c2d12;
+      transform: translateY(-1px);
+    }
+  }
+}
+
+.mq-transposer-figure {
+  .mq-base-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.65rem;
+  }
+}

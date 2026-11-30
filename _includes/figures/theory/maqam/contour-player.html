@@ -1,0 +1,22 @@
+{% assign fig = site.data.figures.theory[include.slug].contourPlayer %}
+<figure class="interactive-figure mq-contour-figure" id="mq-contour-{{ include.slug }}">
+  {% for ex in fig.examples %}
+    {% assign freqs = ex.notes | map: "hz" | join: "," %}
+    {% assign durs = ex.notes | map: "dur" | join: "," %}
+    <div class="mq-contour-row" data-mq-freqs="{{ freqs }}" data-mq-durs="{{ durs }}" data-mq-desc="{{ ex.description | escape }}">
+      <div class="mq-contour-header">
+        <span><strong>{{ ex.title }}</strong></span>
+        <button type="button" class="audio-btn" data-mq-play-contour>▶ Play Contour</button>
+      </div>
+      <div class="mq-contour-notes">
+        {% for n in ex.notes %}
+          <span class="mq-c-pill{% if n.role %} has-role{% endif %}">
+            {{ n.label }}{% if n.accidental %} {% include accidental.html type=n.accidental %}{% endif %}{% if n.role %} <small>({{ n.role }})</small>{% endif %}
+          </span>
+        {% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+  <div class="figure-readout" data-mq-contour-readout>{{ fig.defaultReadout }}</div>
+  <figcaption>{{ fig.caption }}</figcaption>
+</figure>

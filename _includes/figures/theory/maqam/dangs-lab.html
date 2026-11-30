@@ -1,0 +1,31 @@
+{% assign fig = site.data.figures.theory[include.slug].dangsLab %}
+<figure class="interactive-figure mq-dangs-figure" id="mq-dangs-{{ include.slug }}">
+  <div class="mq-dang-meta">
+    {% for d in fig.dangs %}
+      <span class="mq-dang-chip"><strong>{{ d.name }}:</strong> {{ d.formula }}</span>
+    {% endfor %}
+  </div>
+
+  <div class="mq-note-strip">
+    {% for n in fig.notes %}
+      <button
+        type="button"
+        class="mq-note-pill{% if n.roles.size > 0 %} has-role{% endif %}{% if n.optional %} is-optional{% endif %}"
+        data-mq-hz="{{ n.hz }}"
+        data-mq-note="{{ n.info | default: '' | escape }}"
+      >
+        <span class="mq-dang-tag">{{ n.dang }}</span>
+        <span class="mq-pitch">{{ n.label }}{% if n.accidental %} {% include accidental.html type=n.accidental %}{% endif %}</span>
+        <span class="mq-roles">{% if n.roles.size > 0 %}{{ n.roles | join: " · " }}{% else %} {% endif %}</span>
+      </button>
+    {% endfor %}
+  </div>
+
+  <div class="figure-controls">
+    <button type="button" class="audio-btn" data-mq-play-scale>▶ Play Dāngs (Ascending)</button>
+    <button type="button" class="audio-btn" data-mq-play-desc>▶ Play Dāngs (Descending)</button>
+  </div>
+
+  <div class="figure-readout" data-mq-readout>{{ fig.defaultReadout }}</div>
+  <figcaption>{{ fig.caption }}</figcaption>
+</figure>

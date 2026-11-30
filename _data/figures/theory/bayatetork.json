@@ -1,0 +1,86 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Bayāt-e Tork-e Sī-bemol, or play both conjunct dāngs (ط ج ج + ط ط ب) ascending and descending.",
+    "defaultReadout": "Shāhed (B♭) sits on the boundary between both dāngs. Modern performance concludes on B♭, while G marks the historical Khātemeh back to Shūr.",
+    "dangs": [
+      { "name": "1st Dāng", "formula": "ط – ج – ج" },
+      { "name": "2nd Dāng", "formula": "ط – ط – ب" }
+    ],
+    "notes": [
+      { "dang": "D1", "label": "F4", "hz": 349.23, "roles": ["آ", "ی"], "info": "F4 (Āghāz آ / Īst ی): 2nd degree below Shūr's Shāhed; opening pickup and lower resting pause." },
+      { "dang": "D1", "label": "G4", "hz": 392.00, "roles": ["(خ)"], "info": "G4 (Historical Khātemeh): Shūr's Shāhed; used when Bayāt-e Tork returns to its parent dastgāh." },
+      { "dang": "D1", "label": "A4", "accidental": "koron", "hz": 427.47, "roles": [], "info": "A4-koron: Neutral step (ج) linking G4 and B♭4, preserving the Shūr color." },
+      { "dang": "D1/D2", "label": "B♭4", "hz": 466.16, "roles": ["ش", "خ"], "info": "B♭4 (Shāhed ش / Khātemeh خ): 3rd degree above Shūr's Shāhed; boundary between both dāngs and modern finalis." },
+      { "dang": "D2", "label": "C5", "hz": 523.25, "roles": [], "info": "C5: Whole tone (ط) above B♭4, opening the Māhūr-like upper dāng." },
+      { "dang": "D2", "label": "D5", "hz": 587.33, "roles": [], "info": "D5: Major 3rd above B♭4 (whole tone ط above C5)." },
+      { "dang": "D2", "label": "E♭5", "hz": 622.25, "roles": [], "info": "E♭5: Top of the 2nd dāng (semitone ب above D5)." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear the characteristic melodic circulation (gardesh-e naghamāt) of Darāmad-e Bayāt-e Tork ascending from F4 (آ) to B♭4 (ش), touching the upper Māhūr-like dāng, and resolving on B♭4 (خ).",
+    "defaultReadout": "Click Play Contour to hear the opening melodic arc of Darāmad-e Bayāt-e Tork.",
+    "examples": [
+      {
+        "title": "Gardesh-e Naghamāt in Darāmad-e Bayāt-e Tork (Sī-bemol)",
+        "description": "Rises from F4 (آ) through G4 and A4-koron to B♭4 (ش), weaves around B♭4–C5–D5–E♭5, and settles cleanly on B♭4 (خ).",
+        "notes": [
+          { "label": "F4", "hz": 349.23, "dur": 0.30, "role": "آ" },
+          { "label": "G4", "hz": 392.00, "dur": 0.28 },
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.30 },
+          { "label": "B♭4", "hz": 466.16, "dur": 0.48, "role": "ش" },
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.28 },
+          { "label": "G4", "hz": 392.00, "dur": 0.32 },
+          { "label": "F4", "hz": 349.23, "dur": 0.36, "role": "ی" },
+          { "label": "G4", "hz": 392.00, "dur": 0.28 },
+          { "label": "B♭4", "hz": 466.16, "dur": 0.44, "role": "ش" },
+          { "label": "C5", "hz": 523.25, "dur": 0.32 },
+          { "label": "D5", "hz": 587.33, "dur": 0.34 },
+          { "label": "C5", "hz": 523.25, "dur": 0.30 },
+          { "label": "B♭4", "hz": 466.16, "dur": 0.70, "role": "ش/خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Bayāt-e Tork across its standard transposition bases (mabnā-hā), each paired with its corresponding parent Shūr base.",
+    "referenceFreqs": [349.23, 392.00, 427.47, 466.16, 523.25, 587.33, 523.25, 466.16],
+    "bases": [
+      {
+        "label": "Bayāt-e Tork-e Sī-bemol (B♭) — Standard",
+        "semitones": 0,
+        "note": "Reference base, derived from Shūr-e Sol (G).",
+        "tuning": ""
+      },
+      {
+        "label": "Bayāt-e Tork-e Do (C)",
+        "semitones": 2,
+        "note": "Common transposition: derived from Shūr-e Lā (A).",
+        "tuning": ""
+      },
+      {
+        "label": "Bayāt-e Tork-e Fā (F)",
+        "semitones": 7,
+        "note": "Common transposition: derived from Shūr-e Re (D).",
+        "tuning": ""
+      },
+      {
+        "label": "Bayāt-e Tork-e Mī-bemol (E♭)",
+        "semitones": 5,
+        "note": "Occasional transposition: derived from Shūr-e Do (C).",
+        "tuning": ""
+      },
+      {
+        "label": "Bayāt-e Tork-e Sol (G)",
+        "semitones": 9,
+        "note": "Occasional transposition: derived from Shūr-e Mī (E).",
+        "tuning": ""
+      },
+      {
+        "label": "Bayāt-e Tork-e Re (D)",
+        "semitones": 4,
+        "note": "Occasional transposition: derived from Shūr-e Sī (B).",
+        "tuning": ""
+      }
+    ]
+  }
+}

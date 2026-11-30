@@ -1,0 +1,87 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Dashtī-ye Re, or play both conjunct dāngs (ج ج ط + ط ب ط / ج ج ط) ascending and descending.",
+    "defaultReadout": "Shāhed is D5♮ (which also fluctuates as Moteghayyer م to D5-koron), Pīsh-Khātemeh is B♭4 (پ خ), and Khātemeh resolves to Shūr's tonic G4 (خ).",
+    "dangs": [
+      { "name": "1st Dāng", "formula": "ج – ج – ط" },
+      { "name": "2nd Dāng", "formula": "ط – ب – ط (or ج – ج – ط)" }
+    ],
+    "notes": [
+      { "dang": "D1", "label": "G4", "hz": 392.00, "roles": ["خ"], "info": "G4 (Khātemeh خ): Shūr's Shāhed; provides final resolution for Dashtī." },
+      { "dang": "D1", "label": "A4", "accidental": "koron", "hz": 427.47, "roles": [], "info": "A4-koron: Characteristic neutral 2nd (ج) above G4." },
+      { "dang": "D1", "label": "B♭4", "hz": 466.16, "roles": ["آ", "پ خ"], "info": "B♭4 (Āghāz آ / Pīsh-Khātemeh پ خ): 3rd degree above Shūr; opening pitch and pre-final pause preparing closure on G4." },
+      { "dang": "D1/D2", "label": "C5", "hz": 523.25, "roles": ["آ"], "info": "C5 (Alternate Āghāz آ): Boundary between both dāngs (4th degree above Shūr)." },
+      { "dang": "D2", "label": "D5", "accidental": "koron", "hz": 570.61, "roles": ["م"], "optional": true, "info": "D5-koron (Moteghayyer م): Lowered inflection of the 5th degree in descending motion." },
+      { "dang": "D2", "label": "D5♮", "hz": 587.33, "roles": ["ش", "م"], "info": "D5♮ (Shāhed ش / Moteghayyer م): 5th degree above Shūr; focal center of Dashtī-ye Re." },
+      { "dang": "D2", "label": "E♭5", "hz": 622.25, "roles": [], "info": "E♭5: Upper neighbor above D5♮ (semitone ب)." },
+      { "dang": "D2", "label": "F5", "hz": 698.46, "roles": [], "info": "F5: Top of the 2nd dāng (whole tone ط above E♭5)." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear the characteristic melodic circulation (gardesh-e naghamāt) of Darāmad-e Dashtī: opening on B♭4 (آ), dwelling on D5♮ (ش), dipping to D5-koron (م), and resolving down to G4 (خ).",
+    "defaultReadout": "Click Play Contour to hear the opening melodic arc of Darāmad-e Dashtī.",
+    "examples": [
+      {
+        "title": "Gardesh-e Naghamāt in Darāmad-e Dashtī (Re)",
+        "description": "Rises from B♭4 (آ) through C5 to D5♮ (ش) and F5, inflects D5 downward to D5-koron (م) before returning to D5♮, then descends cleanly through C5–B♭4–A4-koron to G4 (خ).",
+        "notes": [
+          { "label": "B♭4", "hz": 466.16, "dur": 0.34, "role": "آ" },
+          { "label": "C5", "hz": 523.25, "dur": 0.30 },
+          { "label": "D5♮", "hz": 587.33, "dur": 0.48, "role": "ش" },
+          { "label": "F5", "hz": 698.46, "dur": 0.32 },
+          { "label": "E♭5", "hz": 622.25, "dur": 0.30 },
+          { "label": "D5♮", "hz": 587.33, "dur": 0.46, "role": "ش" },
+          { "label": "D5", "accidental": "koron", "hz": 570.61, "dur": 0.36, "role": "م" },
+          { "label": "C5", "hz": 523.25, "dur": 0.30 },
+          { "label": "D5♮", "hz": 587.33, "dur": 0.46, "role": "ش/م" },
+          { "label": "C5", "hz": 523.25, "dur": 0.28 },
+          { "label": "B♭4", "hz": 466.16, "dur": 0.38, "role": "پ خ" },
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.30 },
+          { "label": "G4", "hz": 392.00, "dur": 0.72, "role": "خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Dashtī across its standard transposition bases (mabnā-hā), each paired with its corresponding parent Shūr base.",
+    "referenceFreqs": [466.16, 523.25, 587.33, 622.25, 587.33, 523.25, 466.16, 427.47, 392.00],
+    "bases": [
+      {
+        "label": "Dashtī-ye Re (D) — Standard",
+        "semitones": 0,
+        "note": "Reference base, derived from Shūr-e Sol (G).",
+        "tuning": ""
+      },
+      {
+        "label": "Dashtī-ye Mī (E)",
+        "semitones": 2,
+        "note": "Common transposition: derived from Shūr-e Lā (A).",
+        "tuning": ""
+      },
+      {
+        "label": "Dashtī-ye Lā (A)",
+        "semitones": 7,
+        "note": "Common transposition: derived from Shūr-e Re (D).",
+        "tuning": ""
+      },
+      {
+        "label": "Dashtī-ye Sol (G)",
+        "semitones": 5,
+        "note": "Occasional transposition: derived from Shūr-e Do (C).",
+        "tuning": ""
+      },
+      {
+        "label": "Dashtī-ye Sī (B)",
+        "semitones": 9,
+        "note": "Occasional transposition: derived from Shūr-e Mī (E).",
+        "tuning": ""
+      },
+      {
+        "label": "Dashtī-ye Fā-diyez (F♯)",
+        "semitones": 4,
+        "note": "Occasional transposition: derived from Shūr-e Sī (B).",
+        "tuning": ""
+      }
+    ]
+  }
+}

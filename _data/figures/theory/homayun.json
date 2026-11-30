@@ -1,0 +1,73 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Homāyūn-e Lā-koron, or play both conjunct dāngs (ج ج ط + ج هـ ب) ascending and descending.",
+    "defaultReadout": "Uniquely among all 12 systems, Homāyūn's Khātemeh (G) sits on the dāng boundary while its Shāhed (A-koron) sits on the 2nd degree of the 2nd dāng.",
+    "dangs": [
+      { "name": "1st Dāng (Shūr)", "formula": "ج – ج – ط" },
+      { "name": "2nd Dāng (Chahārgāh)", "formula": "ج – هـ – ب" }
+    ],
+    "notes": [
+      { "dang": "D1", "label": "D3", "hz": 146.83, "roles": [], "info": "D3: Bottom of the 1st dāng (often omitted in modern ascending phrases)." },
+      { "dang": "D1", "label": "E3", "accidental": "koron", "hz": 160.12, "roles": ["آ"], "info": "E3-koron (Āghāz آ): 4th degree below Shāhed; often raised to E♮ in modern practice." },
+      { "dang": "D1", "label": "F3", "hz": 174.61, "roles": ["آ"], "info": "F3 (Āghāz آ): 3rd degree below Shāhed; functions as Khātemeh in modern harmonic-minor-influenced Homāyūn." },
+      { "dang": "D1/D2", "label": "G3", "hz": 196.00, "roles": ["خ"], "info": "G3 (Khātemeh خ): Sits on the boundary between both dāngs; traditional finalis of Homāyūn-e Lā-koron." },
+      { "dang": "D2", "label": "A3", "accidental": "koron", "hz": 213.74, "roles": ["ش"], "info": "A3-koron (Shāhed ش): 2nd degree of the 2nd dāng; central focal pitch of Homāyūn-e Lā-koron." },
+      { "dang": "D2", "label": "B3", "hz": 246.94, "roles": [], "info": "B3♮: Creates the signature wide bīshtarīn (هـ) above A3-koron." },
+      { "dang": "D2", "label": "C4", "hz": 261.63, "roles": [], "info": "C4: Top of the 2nd dāng (semitone ب above B3♮)." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear the characteristic melodic circulation (gardesh-e naghamāt) of Darāmad-e Homāyūn rising from F3 to A3-koron (ش) and resolving to G3 (خ).",
+    "defaultReadout": "Click Play Contour to hear the opening melodic arc of Darāmad-e Homāyūn.",
+    "examples": [
+      {
+        "title": "Gardesh-e Naghamāt in Darāmad-e Homāyūn (Lā-koron)",
+        "description": "Opens on F3 (آ), dwells on A3-koron (ش) with upper touches to B3♮ and C4, dips to F3 and E3-koron, and resolves cleanly on G3 (خ).",
+        "notes": [
+          { "label": "F3", "hz": 174.61, "dur": 0.30, "role": "آ" },
+          { "label": "G3", "hz": 196.00, "dur": 0.28 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.48, "role": "ش" },
+          { "label": "B3", "hz": 246.94, "dur": 0.30 },
+          { "label": "C4", "hz": 261.63, "dur": 0.34 },
+          { "label": "B3", "hz": 246.94, "dur": 0.28 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.48, "role": "ش" },
+          { "label": "G3", "hz": 196.00, "dur": 0.30 },
+          { "label": "F3", "hz": 174.61, "dur": 0.30 },
+          { "label": "E3", "accidental": "koron", "hz": 160.12, "dur": 0.28 },
+          { "label": "F3", "hz": 174.61, "dur": 0.30 },
+          { "label": "G3", "hz": 196.00, "dur": 0.72, "role": "خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Dastgāh-e Homāyūn across its standard transposition bases (mabnā-hā).",
+    "referenceFreqs": [174.61, 196.00, 213.74, 246.94, 261.63, 246.94, 213.74, 196.00],
+    "bases": [
+      {
+        "label": "Homāyūn-e Lā-koron (A-koron) — Standard",
+        "semitones": 0,
+        "note": "Reference base (Shāhed = A-koron, Khātemeh = G).",
+        "tuning": ""
+      },
+      {
+        "label": "Homāyūn-e Mī-koron (E-koron)",
+        "semitones": 7,
+        "note": "Transposed up a perfect 5th (Shāhed = E-koron, Khātemeh = D).",
+        "tuning": ""
+      },
+      {
+        "label": "Homāyūn-e Sī-koron (B-koron)",
+        "semitones": 2,
+        "note": "Transposed up a major 2nd (Shāhed = B-koron, Khātemeh = A).",
+        "tuning": ""
+      },
+      {
+        "label": "Homāyūn-e Re-koron (D-koron)",
+        "semitones": 5,
+        "note": "Transposed up a perfect 4th (Shāhed = D-koron, Khātemeh = C).",
+        "tuning": ""
+      }
+    ]
+  }
+}

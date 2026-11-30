@@ -1,0 +1,86 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Shūr-e Sol, or play both conjunct symmetrical dāngs (ج ج ط + ج ج ط) ascending and descending.",
+    "defaultReadout": "Shāhed (ش), Khātemeh (خ), and one Āghāz (آ) all coincide on G, sitting directly on the boundary between the two dāngs.",
+    "dangs": [
+      { "name": "1st Dāng", "formula": "ج – ج – ط" },
+    { "name": "2nd Dāng", "formula": "ج – ج – ط" }
+    ],
+    "notes": [
+      { "dang": "D1", "label": "D3", "hz": 146.83, "roles": [], "info": "D3: Bottom note of the 1st dāng (often omitted on modern tār/setār tuned to F)." },
+      { "dang": "D1", "label": "E3", "accidental": "koron", "hz": 160.12, "roles": [], "info": "E3-koron: Lower register E is koron (ج above D3)." },
+      { "dang": "D1", "label": "F3", "hz": 174.61, "roles": ["آ"], "info": "F3 (Āghāz آ): 2nd degree below Shāhed; starting pitch for ascending darāmads." },
+      { "dang": "D1/D2", "label": "G3", "hz": 196.00, "roles": ["ش", "آ", "خ"], "info": "G3 (Shāhed ش / Khātemeh خ / Āghāz آ): Boundary between both dāngs and focal center of Shūr-e Sol." },
+      { "dang": "D2", "label": "A3", "accidental": "koron", "hz": 213.74, "roles": [], "info": "A3-koron: Characteristic neutral 2nd (mojannab ج) above G3." },
+      { "dang": "D2", "label": "B♭3", "hz": 233.08, "roles": [], "info": "B♭3: Minor 3rd above G3 (ج above A-koron)." },
+      { "dang": "D2", "label": "C4", "hz": 261.63, "roles": [], "info": "C4: Top of the 2nd dāng (perfect 4th above G3)." },
+      { "dang": "Ext", "label": "D4", "accidental": "koron", "hz": 285.30, "roles": ["م"], "optional": true, "info": "D4 (Moteghayyer م): 5th degree above Shāhed; fluctuates between D-koron (285.3 Hz) and D♮ (293.7 Hz)." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear the characteristic melodic circulation (gardesh-e naghamāt) of Darāmad-e Shūr around G3 (ش/خ), including the F3 pickup and A3-koron upper inflection.",
+    "defaultReadout": "Click Play Contour to hear the opening melodic arc of Darāmad-e Shūr.",
+    "examples": [
+      {
+        "title": "Gardesh-e Naghamāt in Darāmad-e Shūr (Sol)",
+        "description": "Starts on F3 (آ), rises through G3 (ش) and A3-koron to B♭3, descends back through G3 into the lower dāng (F3–E3-koron–D3), and cadences on G3 (ش / خ).",
+        "notes": [
+          { "label": "F3", "hz": 174.61, "dur": 0.30, "role": "آ" },
+          { "label": "G3", "hz": 196.00, "dur": 0.45, "role": "ش" },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.30 },
+          { "label": "B♭3", "hz": 233.08, "dur": 0.34 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.30 },
+          { "label": "G3", "hz": 196.00, "dur": 0.50, "role": "ش" },
+          { "label": "F3", "hz": 174.61, "dur": 0.30 },
+          { "label": "E3", "accidental": "koron", "hz": 160.12, "dur": 0.30 },
+          { "label": "F3", "hz": 174.61, "dur": 0.30 },
+          { "label": "G3", "hz": 196.00, "dur": 0.44, "role": "ش" },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.32 },
+          { "label": "G3", "hz": 196.00, "dur": 0.70, "role": "ش/خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Shūr across its standard transposition bases (mabnā-hā) and see how tār string tunings adapt to each base.",
+    "referenceFreqs": [174.61, 196.00, 213.74, 233.08, 261.63, 233.08, 213.74, 196.00],
+    "bases": [
+      {
+        "label": "Shūr-e Sol (G) — Standard",
+        "semitones": 0,
+        "note": "Reference base (Shāhed = G).",
+        "tuning": "C – G – C – F (low to high)"
+      },
+      {
+        "label": "Shūr-e Lā (A)",
+        "semitones": 2,
+        "note": "Common transposition: up a major 2nd (Shāhed = A).",
+        "tuning": "C – G – D – D or C – G – A – D"
+      },
+      {
+        "label": "Shūr-e Re (D)",
+        "semitones": 7,
+        "note": "Common transposition: up a perfect 5th (Shāhed = D).",
+        "tuning": "Adapted to D resonant open strings"
+      },
+      {
+        "label": "Shūr-e Do (C)",
+        "semitones": 5,
+        "note": "Occasional transposition: up a perfect 4th (more common than E and B).",
+        "tuning": ""
+      },
+      {
+        "label": "Shūr-e Mī (E)",
+        "semitones": 9,
+        "note": "Occasional transposition: up a major 6th (Shāhed = E).",
+        "tuning": ""
+      },
+      {
+        "label": "Shūr-e Sī (B)",
+        "semitones": 4,
+        "note": "Occasional transposition: up a major 3rd (Shāhed = B).",
+        "tuning": ""
+      }
+    ]
+  }
+}

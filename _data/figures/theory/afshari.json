@@ -1,0 +1,98 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Afshārī-ye Do, or play the three interlocking dāngs (ط ج ج + ج ط ج + ط ب ط) ascending and descending.",
+    "defaultReadout": "Shāhed is C5, Īst is A4-koron, Moteghayyer is D5 (koron/natural), and Khātemeh can fall on F4 (independent), A4-koron, or G4 (returning to Shūr).",
+    "dangs": [
+      { "name": "1st Dāng", "formula": "ط – ج – ج" },
+      { "name": "2nd Dāng", "formula": "ج – ط – ج" },
+      { "name": "3rd Dāng", "formula": "ط – ب – ط" }
+    ],
+    "notes": [
+      { "dang": "D1", "label": "F4", "hz": 349.23, "roles": ["خ", "آ"], "info": "F4 (Khātemeh خ / Āghāz آ): 2nd degree below Shūr's Shāhed; primary finalis when Afshārī is performed independently." },
+      { "dang": "D1", "label": "G4", "hz": 392.00, "roles": ["(خ)"], "info": "G4 (Shūr Khātemeh): Used when Afshārī concludes as a dependent branch of Dastgāh-e Shūr." },
+      { "dang": "D1/D2", "label": "A4", "accidental": "koron", "hz": 427.47, "roles": ["ی", "(خ)"], "info": "A4-koron (Īst ی / Alternate Khātemeh): 2nd degree above Shūr; leaps directly down to F4 in Afshārī's signature gesture." },
+      { "dang": "D1/D2", "label": "B♭4", "hz": 466.16, "roles": [], "info": "B♭4: Shared bridge between the 1st and 2nd dāngs." },
+      { "dang": "D2/D3", "label": "C5", "hz": 523.25, "roles": ["ش", "آ"], "info": "C5 (Shāhed ش / Āghāz آ): 4th degree above Shūr's Shāhed; central focal pitch of Afshārī-ye Do." },
+      { "dang": "D2/D3", "label": "D5", "accidental": "koron", "hz": 570.61, "roles": ["م"], "info": "D5 (Moteghayyer م): 5th degree above Shūr; typically D-koron (570.6 Hz) ascending and D♮ (587.3 Hz) descending." },
+      { "dang": "D3", "label": "E♭5", "hz": 622.25, "roles": [], "info": "E♭5: Upper pitch of the 3rd dāng (semitone ب above D♮)." },
+      { "dang": "D3", "label": "F5", "hz": 698.46, "roles": [], "info": "F5: Top of the 3rd dāng (whole tone ط above E♭5)." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear both characteristic melodic contours of Darāmad-e Afshārī: one ending on F4 via the signature A4-koron → F4 leap, and one resolving on A4-koron.",
+    "defaultReadout": "Click Play Contour to hear Afshārī's inverted Moteghayyer inflection and signature A-koron → F cadence.",
+    "examples": [
+      {
+        "title": "Contour 1: Resolution to F4 (with Signature A-koron → F4 Leap)",
+        "description": "Leaps from F4 (آ) to C5 (ش), touches D5-koron ascending and D5♮ descending, pauses on A4-koron (ی), and drops directly to F4 (خ) skipping G4.",
+        "notes": [
+          { "label": "F4", "hz": 349.23, "dur": 0.34, "role": "آ" },
+          { "label": "C5", "hz": 523.25, "dur": 0.42, "role": "ش" },
+          { "label": "D5", "accidental": "koron", "hz": 570.61, "dur": 0.30, "role": "م" },
+          { "label": "C5", "hz": 523.25, "dur": 0.30 },
+          { "label": "B♭4", "hz": 466.16, "dur": 0.32 },
+          { "label": "E♭5", "hz": 622.25, "dur": 0.28 },
+          { "label": "D5♮", "hz": 587.33, "dur": 0.32, "role": "م" },
+          { "label": "C5", "hz": 523.25, "dur": 0.42, "role": "ش" },
+          { "label": "B♭4", "hz": 466.16, "dur": 0.30 },
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.50, "role": "ی" },
+          { "label": "F4", "hz": 349.23, "dur": 0.72, "role": "خ" }
+        ]
+      },
+      {
+        "title": "Contour 2: Alternate Resolution to A4-koron",
+        "description": "Follows the same C5 (ش) and D5 (م) inflection, then descends from D5-koron through C5 and B♭4 to conclude on A4-koron (خ).",
+        "notes": [
+          { "label": "F4", "hz": 349.23, "dur": 0.34, "role": "آ" },
+          { "label": "C5", "hz": 523.25, "dur": 0.42, "role": "ش" },
+          { "label": "D5", "accidental": "koron", "hz": 570.61, "dur": 0.30, "role": "م" },
+          { "label": "C5", "hz": 523.25, "dur": 0.38, "role": "ش" },
+          { "label": "B♭4", "hz": 466.16, "dur": 0.32 },
+          { "label": "A4", "accidental": "koron", "hz": 427.47, "dur": 0.72, "role": "خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Afshārī across its standard transposition bases (mabnā-hā), each paired with its corresponding parent Shūr base.",
+    "referenceFreqs": [349.23, 523.25, 570.61, 523.25, 466.16, 427.47, 349.23],
+    "bases": [
+      {
+        "label": "Afshārī-ye Do (C) — Standard",
+        "semitones": 0,
+        "note": "Reference base, derived from Shūr-e Sol (G).",
+        "tuning": ""
+      },
+      {
+        "label": "Afshārī-ye Re (D)",
+        "semitones": 2,
+        "note": "Common transposition: derived from Shūr-e Lā (A).",
+        "tuning": ""
+      },
+      {
+        "label": "Afshārī-ye Sol (G)",
+        "semitones": 7,
+        "note": "Common transposition: derived from Shūr-e Re (D).",
+        "tuning": ""
+      },
+      {
+        "label": "Afshārī-ye Fā (F)",
+        "semitones": 5,
+        "note": "Occasional transposition: derived from Shūr-e Do (C).",
+        "tuning": ""
+      },
+      {
+        "label": "Afshārī-ye Lā (A)",
+        "semitones": 9,
+        "note": "Occasional transposition: derived from Shūr-e Mī (E).",
+        "tuning": ""
+      },
+      {
+        "label": "Afshārī-ye Mī (E)",
+        "semitones": 4,
+        "note": "Occasional transposition: derived from Shūr-e Sī (B).",
+        "tuning": ""
+      }
+    ]
+  }
+}

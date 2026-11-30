@@ -1,0 +1,84 @@
+{
+  "dangsLab": {
+    "caption": "Click any pitch to hear its tuning in Segāh-e Lā-koron, or play both conjunct symmetrical dāngs (ج ط ج + ج ط ج) ascending and descending.",
+    "defaultReadout": "Shāhed (ش), Khātemeh (خ), and one Āghāz (آ) coincide on A-koron at the boundary between both dāngs, with C as the second Āghāz.",
+    "dangs": [
+      { "name": "1st Dāng", "formula": "ج – ط – ج" },
+      { "name": "2nd Dāng", "formula": "ج – ط – ج" }
+    ],
+    "notes": [
+      { "dang": "D1", "label": "E3", "accidental": "koron", "hz": 160.12, "roles": [], "info": "E3-koron: Lowest pitch of Segāh's sound field and bottom of the 1st dāng." },
+      { "dang": "D1", "label": "F3", "hz": 174.61, "roles": [], "info": "F3: Crucial cadential pitch in Segāh's forūds; leaps directly to A3-koron in opening and closing formulas." },
+      { "dang": "D1", "label": "G3", "hz": 196.00, "roles": [], "info": "G3: Whole tone (ط) above F3; characteristically omitted at phrase openings and cadences." },
+      { "dang": "D1/D2", "label": "A3", "accidental": "koron", "hz": 213.74, "roles": ["ش", "خ", "آ"], "info": "A3-koron (Shāhed ش / Khātemeh خ / Āghāz آ): Boundary between both dāngs and tonal home of Segāh-e Lā-koron." },
+      { "dang": "D2", "label": "B♭3", "hz": 233.08, "roles": [], "info": "B♭3: Neutral step (ج) above A3-koron." },
+      { "dang": "D2", "label": "C4", "hz": 261.63, "roles": ["آ"], "info": "C4 (Āghāz آ): Whole tone (ط) above B♭3; serves as an upper starting pitch." },
+      { "dang": "D2", "label": "D4", "accidental": "koron", "hz": 285.30, "roles": [], "info": "D4-koron: Top of the 2nd dāng (ج above C4); also appears as variable D♮/D-koron in Ḥeṣār and Yatīm-e Segāh." },
+      { "dang": "Ext", "label": "E♭4", "hz": 311.13, "roles": [], "optional": true, "info": "E♭4: Occasional upper neighbor above the 2nd dāng." }
+    ]
+  },
+  "contourPlayer": {
+    "caption": "Hear the melodic circulation (gardesh-e naghamāt) of Darāmad-e Segāh alongside the signature opening/closing sarmashq shared by Segāh and Chahārgāh.",
+    "defaultReadout": "Click Play Contour to hear Segāh's melodic arc and its signature F → A-koron leap.",
+    "examples": [
+      {
+        "title": "Gardesh-e Naghamāt in Darāmad-e Segāh (Lā-koron)",
+        "description": "Rises from E3-koron and F3 to A3-koron (ش), climbs through C4 and D4-koron, descends through B♭3 to A3-koron, and closes via F3 → A3-koron (خ) skipping G3.",
+        "notes": [
+          { "label": "E3", "accidental": "koron", "hz": 160.12, "dur": 0.24 },
+          { "label": "F3", "hz": 174.61, "dur": 0.28 },
+          { "label": "F3", "hz": 174.61, "dur": 0.24 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.48, "role": "ش" },
+          { "label": "C4", "hz": 261.63, "dur": 0.30 },
+          { "label": "D4", "accidental": "koron", "hz": 285.30, "dur": 0.32 },
+          { "label": "C4", "hz": 261.63, "dur": 0.30 },
+          { "label": "B♭3", "hz": 233.08, "dur": 0.30 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.44, "role": "ش" },
+          { "label": "F3", "hz": 174.61, "dur": 0.34 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.72, "role": "خ" }
+        ]
+      },
+      {
+        "title": "Shared Segāh / Chahārgāh Sarmashq",
+        "description": "The hallmark opening and cadential motif shared by Segāh and Chahārgāh: E3-koron – F3 – F3 – A3-koron (omitting G3).",
+        "notes": [
+          { "label": "E3", "accidental": "koron", "hz": 160.12, "dur": 0.24 },
+          { "label": "F3", "hz": 174.61, "dur": 0.24 },
+          { "label": "F3", "hz": 174.61, "dur": 0.32 },
+          { "label": "F3", "hz": 174.61, "dur": 0.32 },
+          { "label": "A3", "accidental": "koron", "hz": 213.74, "dur": 0.72, "role": "ش/خ" }
+        ]
+      }
+    ]
+  },
+  "transposer": {
+    "caption": "Compare Dastgāh-e Segāh across its standard and rare transposition bases (mabnā-hā).",
+    "referenceFreqs": [160.12, 174.61, 213.74, 233.08, 261.63, 233.08, 213.74, 174.61, 213.74],
+    "bases": [
+      {
+        "label": "Segāh-e Lā-koron (A-koron) — Standard",
+        "semitones": 0,
+        "note": "Reference base (Shāhed & Khātemeh = A-koron).",
+        "tuning": ""
+      },
+      {
+        "label": "Segāh-e Mī-koron (E-koron)",
+        "semitones": 7,
+        "note": "Common transposition: up a perfect 5th (Shāhed = E-koron).",
+        "tuning": ""
+      },
+      {
+        "label": "Segāh-e Sī-koron (B-koron)",
+        "semitones": 2,
+        "note": "Rare transposition: up a major 2nd (Shāhed = B-koron).",
+        "tuning": ""
+      },
+      {
+        "label": "Segāh-e Fā-sori (F-sori)",
+        "semitones": 9,
+        "note": "Rare transposition: up a major 6th (Shāhed = F-sori).",
+        "tuning": ""
+      }
+    ]
+  }
+}
