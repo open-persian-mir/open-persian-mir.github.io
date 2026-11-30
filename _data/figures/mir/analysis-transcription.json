@@ -1,0 +1,34 @@
+{
+  "searchPlaceholder": "Search analysis & transcription papers (e.g., self-supervised, intonation, grammar)…",
+  "filters": ["Self-Supervised", "Intonation & Tuning", "Grammar & Structure"],
+  "caption": "Curated research papers on computational analysis, intonation extraction, and transcription in Persian music.",
+  "items": [
+    {
+      "title": "On the Effectiveness of Self-Supervised Pre-Trained Models for Persian Traditional Music Information Retrieval",
+      "authors": "B. BabaAli, P. Mohseni",
+      "year": "2026",
+      "type": "Springer",
+      "tags": ["self-supervised"],
+      "description": "Evaluates the transferability and effectiveness of self-supervised pre-trained audio foundation models for Persian traditional MIR tasks.",
+      "url": "https://link.springer.com/article/10.1186/s13636-025-00440-3"
+    },
+    {
+      "title": "Computational Extraction of Intonation and Tuning Systems",
+      "authors": "J. Bonada, et al.",
+      "year": "2025",
+      "type": "arXiv",
+      "tags": ["intonation & tuning"],
+      "description": "Develops computational methods for extracting microtonal intonation profiles and underlying tuning systems directly from musical recordings.",
+      "url": "https://arxiv.org/abs/2503.11956"
+    },
+    {
+      "title": "Grammatical Structure and Grammatical Variations in Persian Music",
+      "authors": "M. Kanani, et al.",
+      "year": "2025",
+      "type": "arXiv",
+      "tags": ["grammar & structure"],
+      "description": "Analyzes formal grammatical structures and melodic variations across the Persian classical repertoire.",
+      "url": "https://arxiv.org/abs/2507.10708"
+    }
+  ]
+}

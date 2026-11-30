@@ -1,0 +1,94 @@
+// _sass/pages/mir/_mir.scss
+.mir-browser-figure {
+  .mir-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    align-items: center;
+    margin-bottom: 0.85rem;
+  }
+
+  .mir-search {
+    flex: 1 1 220px;
+    padding: 0.45rem 0.7rem;
+    border-radius: 8px;
+    border: 1px solid rgba(120, 90, 60, 0.35);
+    background: rgba(255, 255, 255, 0.75);
+    font: inherit;
+    font-size: 0.92rem;
+  }
+
+  .mir-filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .mir-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 0.65rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .mir-card {
+    padding: 0.8rem 0.95rem;
+    border-radius: 8px;
+    border: 1px solid rgba(120, 90, 60, 0.28);
+    background: rgba(255, 255, 255, 0.55);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+
+    &:hover {
+      border-color: #7c2d12;
+      transform: translateY(-1px);
+    }
+
+    &.is-hidden {
+      display: none;
+    }
+  }
+
+  .mir-card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .mir-card-title {
+    margin: 0;
+    font-size: 0.98rem;
+    flex: 1 1 auto;
+
+    a {
+      text-decoration: none;
+      color: #7c2d12;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .mir-badge {
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 0.1rem 0.45rem;
+    border-radius: 999px;
+    background: rgba(124, 45, 18, 0.12);
+    border: 1px solid rgba(124, 45, 18, 0.25);
+  }
+
+  .mir-card-authors {
+    font-size: 0.84rem;
+    font-style: italic;
+    opacity: 0.85;
+    margin-bottom: 0.3rem;
+  }
+
+  .mir-card-desc {
+    margin: 0;
+    font-size: 0.88rem;
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "searchPlaceholder": "Search datasets (e.g., Shur, Radif, polyphonic, dastgah)…",
+  "filters": ["Audio", "Symbolic"],
+  "caption": "Primary audio and symbolic datasets used in Persian Music Information Retrieval.",
+  "items": [
+    {
+      "title": "Shur",
+      "type": "Audio",
+      "tags": ["audio", "instrument"],
+      "description": "A polyphonic instrument classification dataset for Persian music.",
+      "url": "https://huggingface.co/datasets/dibahadie/Shur"
+    },
+    {
+      "title": "IRMA",
+      "type": "Audio",
+      "tags": ["audio", "symbolic", "radif"],
+      "description": "A collection of symbolic and analytical representations of canonical radif repertoires in Iranian classical music.",
+      "url": "https://github.com/SepiSha/irma-dataset"
+    },
+    {
+      "title": "Radif Corpus",
+      "type": "Symbolic",
+      "tags": ["symbolic", "radif"],
+      "description": "A digital corpus representing the complete non-metrical Radif repertoire.",
+      "url": "https://arxiv.org/abs/2507.10456"
+    },
+    {
+      "title": "HamNava",
+      "type": "Audio",
+      "tags": ["audio", "instrument"],
+      "description": "Multi-label dataset for Persian musical instrument classification.",
+      "url": "https://navaalab.github.io/resources/dataset/hamnava.html"
+    },
+    {
+      "title": "Nava",
+      "type": "Audio",
+      "tags": ["audio", "dastgah", "instrument"],
+      "description": "Benchmark for Dastgāh and instrument recognition.",
+      "url": "https://jasp.tabrizu.ac.ir/article_10444.html?lang=en"
+    },
+    {
+      "title": "PCMIR",
+      "type": "Audio",
+      "tags": ["audio", "instrument"],
+      "description": "Monophonic Persian Classical Music Instrument Recognition Dataset.",
+      "url": "https://jasp.tabrizu.ac.ir/article_10444.html?lang=en"
+    }
+  ]
+}

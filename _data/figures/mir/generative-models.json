@@ -1,0 +1,34 @@
+{
+  "searchPlaceholder": "Search generative music papers (e.g., AlimNet, ACGAN, transfer learning, RBM)…",
+  "filters": ["Transfer Learning", "GANs", "RBMs & Automata"],
+  "caption": "Curated research papers on generative modeling and deep learning for Persian music.",
+  "items": [
+    {
+      "title": "Transfer Learning for Underrepresented Music Generation",
+      "authors": "A. Doosti Sanjani",
+      "year": "2023",
+      "type": "arXiv",
+      "tags": ["transfer learning"],
+      "description": "Investigates transfer learning strategies to overcome data scarcity when training generative music models for underrepresented traditions.",
+      "url": "https://arxiv.org/abs/2306.00281"
+    },
+    {
+      "title": "Classical Music Generation in Distinct Dastgahs with AlimNet ACGAN",
+      "authors": "S. Malekzadeh, et al.",
+      "year": "2019",
+      "type": "arXiv",
+      "tags": ["gans"],
+      "description": "Introduces AlimNet, an Auxiliary Classifier Generative Adversarial Network (ACGAN) conditioned to generate Persian classical music in distinct dastgāhs.",
+      "url": "https://arxiv.org/abs/1901.04696"
+    },
+    {
+      "title": "Capturing the Dynamics of Cellular Automata, for the Generation of Synthetic Persian Music, Using Conditional Restricted Boltzmann Machines",
+      "authors": "S. Arshi, D. N. Davis",
+      "year": "2017",
+      "type": "Research Paper",
+      "tags": ["rbms & automata"],
+      "description": "Combines cellular automata dynamics with Conditional Restricted Boltzmann Machines (CRBMs) to synthesize Persian musical sequences.",
+      "url": "https://www.researchgate.net/publication/321171775_Capturing_the_Dynamics_of_Cellular_Automata_for_the_Generation_of_Synthetic_Persian_Music_Using_Conditional_Restricted_Boltzmann_Machines"
+    }
+  ]
+}

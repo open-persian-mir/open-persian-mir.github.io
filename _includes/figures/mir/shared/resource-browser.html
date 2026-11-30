@@ -1,0 +1,47 @@
+{% assign fig = site.data.figures.mir[include.slug] %}
+<figure class="interactive-figure mir-browser-figure" id="mir-{{ include.slug }}">
+  <div class="mir-toolbar">
+    <input
+      type="search"
+      class="mir-search"
+      placeholder="{{ fig.searchPlaceholder | default: 'Filter by title, author, year, or keyword…' }}"
+      aria-label="Filter resources"
+      data-mir-search
+    >
+    {% if fig.filters.size > 0 %}
+      <div class="mir-filter-group" role="group" aria-label="Filter by category">
+        <button type="button" class="audio-btn active" data-mir-filter="all">All</button>
+        {% for f in fig.filters %}
+          <button type="button" class="audio-btn" data-mir-filter="{{ f | downcase }}">{{ f }}</button>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+
+  <div class="mir-cards" data-mir-list>
+    {% for item in fig.items %}
+      <article
+        class="mir-card"
+        data-mir-tags="{{ item.tags | join: ',' | downcase }}"
+        data-mir-text="{{ item.title | downcase }} {{ item.authors | downcase }} {{ item.year }} {{ item.description | downcase }}"
+      >
+        <div class="mir-card-head">
+          <h3 class="mir-card-title">
+            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>
+          </h3>
+          {% if item.year %}<span class="mir-badge">{{ item.year }}</span>{% endif %}
+          {% if item.type %}<span class="mir-badge is-type">{{ item.type }}</span>{% endif %}
+        </div>
+        {% if item.authors %}
+          <div class="mir-card-authors">{{ item.authors }}</div>
+        {% endif %}
+        {% if item.description %}
+          <p class="mir-card-desc">{{ item.description }}</p>
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+
+  <div class="figure-readout" data-mir-count>Showing {{ fig.items.size }} of {{ fig.items.size }} entries.</div>
+  {% if fig.caption %}<figcaption>{{ fig.caption }}</figcaption>{% endif %}
+</figure>

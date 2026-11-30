@@ -1,0 +1,34 @@
+{
+  "searchPlaceholder": "Search instrument detection papers (e.g., contrastive, polyphonic, PCMIR)…",
+  "filters": ["Contrastive", "Polyphonic", "Monophonic"],
+  "caption": "Curated research papers on Persian classical musical instrument recognition.",
+  "items": [
+    {
+      "title": "Supervised Contrastive Models for MIR in Classical Persian Music",
+      "authors": "A. A. Katamjani, et al.",
+      "year": "2026",
+      "type": "TISMIR",
+      "tags": ["contrastive", "polyphonic"],
+      "description": "Applies supervised contrastive learning frameworks to Music Information Retrieval tasks in classical Persian music.",
+      "url": "https://transactions.ismir.net/articles/10.5334/tismir.271"
+    },
+    {
+      "title": "Persian Musical Instruments Classification Using Polyphonic Data Augmentation",
+      "authors": "D. Hadi, et al.",
+      "year": "2025",
+      "type": "Journal Article",
+      "tags": ["polyphonic"],
+      "description": "Addresses multi-instrument recognition in Persian music through targeted polyphonic data augmentation strategies.",
+      "url": "https://jasp.tabrizu.ac.ir/article_10444.html?lang=en"
+    },
+    {
+      "title": "Persian Classical Music Instrument Recognition (PCMIR) Using a Novel Persian Music Database",
+      "authors": "S. Mousavi, et al.",
+      "year": "2019",
+      "type": "IEEE",
+      "tags": ["monophonic"],
+      "description": "Introduces the PCMIR monophonic Persian classical music instrument database and baseline recognition methods.",
+      "url": "https://ieeexplore.ieee.org/document/8965166"
+    }
+  ]
+}

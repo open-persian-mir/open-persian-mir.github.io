@@ -1,0 +1,97 @@
+{
+  "searchPlaceholder": "Search dastgāh recognition papers (e.g., AzarNet, Markov, SVM, DNN)…",
+  "filters": ["Deep Learning", "Classical ML", "Probabilistic & Melodic"],
+  "caption": "Curated research papers on automatic dastgāh and modal recognition in Persian classical music.",
+  "items": [
+    {
+      "title": "Iranian Traditional Music Subgenre Recognition Using Ensemble Learning",
+      "authors": "S. Ghazanfaripour, et al.",
+      "year": "2025",
+      "type": "Research Paper",
+      "tags": ["classical ml", "deep learning"],
+      "description": "Combines ensemble learning with graph-based representations for dastgāh subgenre recognition and introduces a new database.",
+      "url": "https://www.researchgate.net/publication/392263884_Iranian_Traditional_Music_Subgenre_Dastgah_Recognition_Using_Ensemble_Learning_And_Graph-Based_Representation_By_Introducing_New_Database"
+    },
+    {
+      "title": "Iranian Modal Music (Dastgah) Detection Using DNNs",
+      "authors": "D. Ebrat, et al.",
+      "year": "2022",
+      "type": "arXiv",
+      "tags": ["deep learning"],
+      "description": "Applies deep neural network architectures to detect Iranian modal systems (dastgāhs) directly from audio.",
+      "url": "https://arxiv.org/abs/2203.15335"
+    },
+    {
+      "title": "Automatic Dastgah Recognition Using Markov Models",
+      "authors": "L. Ciamarone, B. Bozkurt, X. Serra",
+      "year": "2021",
+      "type": "UPF / MTG",
+      "tags": ["probabilistic & melodic"],
+      "description": "Models sequential pitch and modal transitions using Markov models for automatic dastgāh classification.",
+      "url": "https://repositori.upf.edu/server/api/core/bitstreams/5b7a5419-6d53-4249-86c4-42512152cd3e/content"
+    },
+    {
+      "title": "Instrument-Independent Dastgah Recognition Using AzarNet",
+      "authors": "S. R. Azar, et al.",
+      "year": "2018",
+      "type": "arXiv",
+      "tags": ["deep learning"],
+      "description": "Proposes AzarNet for recognizing Persian dastgāhs across different solo instruments without instrument-specific training.",
+      "url": "https://arxiv.org/abs/1812.07017"
+    },
+    {
+      "title": "Classification of Iranian Traditional Musical Modes (Dastgāh) with Artificial Neural Network",
+      "authors": "B. Beigzadeh, M. B. Koochesfahani",
+      "year": "2016",
+      "type": "Journal Article",
+      "tags": ["deep learning"],
+      "description": "Uses artificial neural networks to classify traditional Iranian musical modes from extracted acoustic features.",
+      "url": "https://tava.isav.ir/article_20515_014e9a539b0a40ad7f66d375722ec86e.pdf"
+    },
+    {
+      "title": "Automatic Recognition of Persian Musical Modes in Audio Musical Signals",
+      "authors": "P. Heydarian",
+      "year": "2016",
+      "type": "Semantic Scholar",
+      "tags": ["classical ml", "probabilistic & melodic"],
+      "description": "Investigates signal-processing and feature-extraction pipelines for recognizing Persian musical modes in audio recordings.",
+      "url": "https://www.semanticscholar.org/paper/Automatic-recognition-of-Persian-musical-modes-in-Heydarian/85cdb2d6d718f474d50269289e5200a30b4410f2"
+    },
+    {
+      "title": "Classification of the Radif of Mirza Abdollah, a Canonic Repertoire of Persian Music, Using SVM Method",
+      "authors": "M. A. Layegh, et al.",
+      "year": "2014",
+      "type": "Research Paper",
+      "tags": ["classical ml"],
+      "description": "Applies Support Vector Machines (SVM) to classify modal systems within the canonical Radif of Mirzā Abdollāh.",
+      "url": "https://www.researchgate.net/publication/259582467_Classification_of_the_Radif_of_Mirza_Abdollah_a_Canonic_Repertoire_of_Persian_Music_Using_SVM_Method"
+    },
+    {
+      "title": "Iranian Traditional Music Dastgah Classification",
+      "authors": "S. Abdoli",
+      "year": "2011",
+      "type": "ISMIR / ResearchGate",
+      "tags": ["classical ml", "probabilistic & melodic"],
+      "description": "Foundational study on classifying Iranian traditional music dastgāhs using pitch-class and microtonal interval profiles.",
+      "url": "https://www.researchgate.net/publication/220723522_Iranian_Traditional_Music_Dastgah_Classification"
+    },
+    {
+      "title": "Dastgāh Recognition in Iranian Music: Different Features and Optimized Parameters",
+      "authors": "P. Heydarian, D. Bainbridge",
+      "year": "2006",
+      "type": "ACM",
+      "tags": ["classical ml"],
+      "description": "Evaluates multiple acoustic feature sets and parameter optimizations for automated dastgāh recognition.",
+      "url": "https://dl.acm.org/doi/10.1145/3358664.3361873"
+    },
+    {
+      "title": "Recognition of Dastgah and Maqam for Persian Music with Detecting Skeletal Melodic Models",
+      "authors": "N. Darabi, et al.",
+      "year": "2006",
+      "type": "Research Paper",
+      "tags": ["probabilistic & melodic"],
+      "description": "Identifies Persian dastgāhs and maqāms by extracting and matching underlying skeletal melodic models.",
+      "url": "https://www.researchgate.net/publication/252067675_RECOGNITION_OF_DASTGAH_AND_MAQAM_FOR_PERSIAN_MUSIC_WITH_DETECTING_SKELETAL_MELODIC_MODELS"
+    }
+  ]
+}
