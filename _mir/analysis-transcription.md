@@ -17,12 +17,3 @@ Computational analysis and transcription of Persian classical music address foun
 Filter papers by analytical focus or search by title, author, and year:
 
 {% include figures/mir/shared/resource-browser.html slug="analysis-transcription" %}
-
----
-
-## License & Citation
-
-This curated resource collection is licensed under **CC-BY-4.0**. If you use this collection in your research, please cite:
-
-```text
-Diba Hadi Esfangereh. (2026). Culturally-Grounded-MIR: A Comprehensive Research Hub. GitHub.    

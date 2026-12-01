@@ -17,12 +17,3 @@ Automatic instrument recognition in Persian classical music requires distinguish
 Filter papers by methodological focus or search by title, author, and year:
 
 {% include figures/mir/shared/resource-browser.html slug="instrument-detection" %}
-
----
-
-## License & Citation
-
-This curated resource collection is licensed under **CC-BY-4.0**. If you use this collection in your research, please cite:
-
-```text
-Diba Hadi Esfangereh. (2026). Culturally-Grounded-MIR: A Comprehensive Research Hub. GitHub.
